@@ -12,3 +12,10 @@ frontend/dist/
 *.tsbuildinfo
 frontend/vite.config.js
 frontend/vite.config.d.ts
+
+# deployment secrets
+.env
+deploy/cloudflared/*.json
+deploy/cloudflared/config.yml
+deploy/worker/node_modules/
+deploy/worker/.wrangler/

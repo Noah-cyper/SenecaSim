@@ -1,0 +1,43 @@
+# SenecaSim deployment stack.
+#
+#   backend     — FastAPI + engine + real Modbus TCP server (the origin)
+#   cloudflared — Cloudflare Tunnel that publishes the backend to the internet
+#                 (HTTP + WebSocket) without opening inbound ports.
+#
+# The Cloudflare Worker (deploy/worker) proxies  /api  and  /ws  from the public
+# HMI domain to this backend via the tunnel; Cloudflare Pages serves the HMI.
+# Copy .env.example -> .env and fill TUNNEL_TOKEN before `docker compose up`.
+
+services:
+  backend:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: senecasim-backend:latest
+    restart: unless-stopped
+    environment:
+      - SENECASIM_HOST=0.0.0.0
+      - SENECASIM_PORT=8000
+    ports:
+      # Expose only what you need on the host. 8000 is optional if you reach the
+      # backend solely through the tunnel. 5020 = Modbus TCP for LAN PLCs.
+      - "127.0.0.1:8000:8000"
+      - "5020:5020"
+    volumes:
+      # persist saved projects (SQLite + JSON) across restarts
+      - senecasim_projects:/app/projects
+
+  cloudflared:
+    image: cloudflare/cloudflared:latest
+    restart: unless-stopped
+    command: tunnel --no-autoupdate run
+    environment:
+      # Token-based tunnel created in the Cloudflare Zero Trust dashboard.
+      # In the dashboard, route your api hostname (e.g. api-senecasim.example.com)
+      # to  http://backend:8000  as the tunnel's public hostname / ingress rule.
+      - TUNNEL_TOKEN=${TUNNEL_TOKEN}
+    depends_on:
+      - backend
+
+volumes:
+  senecasim_projects:

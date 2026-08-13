@@ -1,0 +1,20 @@
+# Cloudflare Worker: edge proxy that forwards /api and /ws from the public HMI
+# domain to the backend origin (Cloudflare Tunnel). Fill in your own domain and
+# backend hostname, then:  cd deploy/worker && npx wrangler deploy
+#
+# Docs: https://developers.cloudflare.com/workers/
+
+name = "senecasim-proxy"
+main = "src/worker.js"
+compatibility_date = "2024-11-01"
+
+# Only these paths hit the Worker; Pages serves the rest of the domain.
+# Replace senecasim.example.com with your HMI domain (must be a zone on Cloudflare).
+routes = [
+  { pattern = "senecasim.example.com/api/*", zone_name = "example.com" },
+  { pattern = "senecasim.example.com/ws",    zone_name = "example.com" },
+]
+
+[vars]
+# Backend origin published by the Cloudflare Tunnel (cloudflared service).
+BACKEND_ORIGIN = "https://api-senecasim.example.com"

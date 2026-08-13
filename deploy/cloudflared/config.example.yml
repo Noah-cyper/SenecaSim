@@ -1,0 +1,31 @@
+# Alternative to the TUNNEL_TOKEN approach: a named tunnel with a credentials
+# file. Use this if you prefer managing ingress in-repo instead of the dashboard.
+#
+#   cloudflared tunnel login
+#   cloudflared tunnel create senecasim
+#   # copy the generated <UUID>.json credentials next to this file
+#   cloudflared tunnel route dns senecasim api-senecasim.example.com
+#   cloudflared tunnel --config deploy/cloudflared/config.yml run
+#
+# When using this file, drop the TUNNEL_TOKEN env in docker-compose and instead
+# mount ~/.cloudflared (or this dir) into the cloudflared container and set
+# `command: tunnel --config /etc/cloudflared/config.yml run`.
+
+tunnel: senecasim
+credentials-file: /etc/cloudflared/senecasim.json
+
+ingress:
+  # Public HTTP + WebSocket entrypoint for the backend (API + /ws).
+  - hostname: api-senecasim.example.com
+    service: http://backend:8000
+
+  # OPTIONAL: expose the real Modbus TCP server to a remote PLC over the tunnel.
+  # This is raw TCP, NOT HTTP — a browser/HTTP proxy cannot reach it. The PLC
+  # side must run `cloudflared access tcp --hostname modbus-senecasim.example.com
+  # --url localhost:5020` (or use Cloudflare Spectrum). Prefer keeping Modbus on
+  # the LAN unless you specifically need remote PLC access.
+  - hostname: modbus-senecasim.example.com
+    service: tcp://backend:5020
+
+  # Required catch-all.
+  - service: http_status:404
