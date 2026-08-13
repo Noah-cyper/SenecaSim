@@ -2,7 +2,7 @@ import { useState } from "react";
 import type { DeviceInstance, Sensor } from "../types";
 import { api } from "../api";
 
-const MODES = ["manual", "slider", "ramp", "sine", "random"];
+const MODES = ["manual", "slider", "ramp", "sine", "random", "external"];
 const SENSOR_FAULTS = ["normal", "disconnected", "zero", "under_range", "over_range", "short_circuit"];
 const DEVICE_FAULTS = ["normal", "device_offline", "comm_loss", "power_failure"];
 

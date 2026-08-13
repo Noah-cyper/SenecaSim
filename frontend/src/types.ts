@@ -24,11 +24,22 @@ export interface ProtocolStatus {
   extra: Record<string, unknown>;
 }
 
+export interface SnapshotSensor {
+  id: string;
+  name: string;
+  value: number;
+  mode: string;
+  fault: string;
+  source: "virtual" | "external";
+  eng_unit: string;
+}
+
 export interface Snapshot {
   type: string;
   mode: "SIMULATION" | "HARDWARE_IN_THE_LOOP";
   running: boolean;
   samples: Sample[];
+  sensors: SnapshotSensor[];
   protocols: ProtocolStatus[];
 }
 

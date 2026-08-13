@@ -27,6 +27,7 @@ class SignalMode(str, Enum):
     SINE = "sine"
     RANDOM = "random"
     SCENARIO = "scenario"
+    EXTERNAL = "external"      # value driven by REAL field data pushed via /api/ingest
 
 
 class ChannelStatus(str, Enum):
@@ -72,6 +73,11 @@ class Sensor(BaseModel):
     mode_params: dict[str, Any] = Field(default_factory=dict)
     value: float = 0.0                  # current engineering value
     fault: FaultState = FaultState.NORMAL
+    # For EXTERNAL mode: if a fresh reading is not ingested within this many
+    # seconds the channel is treated as comm_loss (a real dead-signal fault).
+    # 0 disables staleness checking.
+    stale_after_s: float = 0.0
+    source: str = "virtual"             # "virtual" | "external" (real field data)
 
 
 class ChannelConfig(BaseModel):

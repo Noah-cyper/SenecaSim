@@ -29,7 +29,11 @@ def update_sensor_value(sensor: Sensor, elapsed_s: float) -> float:
     p = sensor.mode_params or {}
     lo, hi = sensor.eng_min, sensor.eng_max
 
-    if sensor.mode in (SignalMode.MANUAL, SignalMode.SLIDER, SignalMode.SCENARIO):
+    # MANUAL/SLIDER: UI-authoritative. SCENARIO: set by the scenario runner.
+    # EXTERNAL: set by real field data pushed via /api/ingest. In all these the
+    # current sensor.value is authoritative and simply held between updates.
+    if sensor.mode in (SignalMode.MANUAL, SignalMode.SLIDER,
+                       SignalMode.SCENARIO, SignalMode.EXTERNAL):
         return _clamp(sensor.value, min(lo, hi), max(lo, hi))
 
     if sensor.mode == SignalMode.RAMP:

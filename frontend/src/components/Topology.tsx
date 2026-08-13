@@ -1,16 +1,20 @@
-import type { DeviceInstance, Sample, Sensor } from "../types";
+import type { DeviceInstance, Sample, Sensor, SnapshotSensor } from "../types";
 
 export function Topology({
   sensors,
   devices,
   samples,
+  liveSensors = [],
 }: {
   sensors: Sensor[];
   devices: DeviceInstance[];
   samples: Sample[];
+  liveSensors?: SnapshotSensor[];
 }) {
   const sampleFor = (dev: string, ch: string) =>
     samples.find((s) => s.device_id === dev && s.channel_id === ch);
+  const isReal = (sensorId?: string) =>
+    liveSensors.find((s) => s.id === sensorId)?.source === "external";
 
   return (
     <section className="panel">
@@ -20,10 +24,13 @@ export function Topology({
           dev.channels.map((ch) => {
             const s = sampleFor(dev.id, ch.channel_id);
             const sensor = sensors[0]; // MVP: single chain; extend per connection
+            const real = isReal(sensor?.id);
             return (
               <div className="chain" key={`${dev.id}.${ch.channel_id}`}>
-                <div className="node sensor">
-                  <div className="node-title">Virtual Sensor</div>
+                <div className={`node sensor ${real ? "real" : ""}`}>
+                  <div className="node-title">
+                    {real ? "● REAL Sensor (LIVE)" : "Virtual Sensor"}
+                  </div>
                   <div className="node-body">{sensor?.name ?? "—"}</div>
                   <div className="node-sub">
                     {s ? `${s.eng_value.toFixed(2)} ${s.eng_unit}` : ""}

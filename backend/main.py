@@ -9,13 +9,18 @@ from __future__ import annotations
 import asyncio
 import contextlib
 import json
+import os
 from pathlib import Path
-from typing import Any
+from typing import Any, Optional
 
-from fastapi import FastAPI, HTTPException, WebSocket, WebSocketDisconnect
+from fastapi import FastAPI, Header, HTTPException, WebSocket, WebSocketDisconnect
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel
+
+# Optional shared secret for the real-signal ingest endpoints. When set (env
+# SENECASIM_INGEST_TOKEN), edge agents must send it in the X-Ingest-Token header.
+INGEST_TOKEN = os.environ.get("SENECASIM_INGEST_TOKEN")
 
 from backend.runtime import Runtime
 from backend.store import ProjectStore
@@ -65,11 +70,19 @@ hub = Hub()
 
 def _snapshot_payload() -> dict[str, Any]:
     samples = [s.model_dump() for s in runtime.engine.latest_samples()]
+    sensors = [
+        {
+            "id": s.id, "name": s.name, "value": s.value, "mode": s.mode.value,
+            "fault": s.fault.value, "source": s.source, "eng_unit": s.eng_unit,
+        }
+        for s in runtime.engine.project.sensors
+    ]
     return {
         "type": "snapshot",
         "mode": runtime.engine.project.mode.value,
         "running": runtime.engine.is_running(),
         "samples": samples,
+        "sensors": sensors,
         "protocols": [s.__dict__ for s in runtime.engine.protocols.statuses()],
     }
 
@@ -120,6 +133,20 @@ class ProjectModeBody(BaseModel):
 
 class SaveBody(BaseModel):
     name: str | None = None
+
+
+class IngestReading(BaseModel):
+    sensor_id: str
+    value: float
+
+
+class IngestBatch(BaseModel):
+    readings: list[IngestReading]
+
+
+def _require_ingest_token(token: Optional[str]) -> None:
+    if INGEST_TOKEN and token != INGEST_TOKEN:
+        raise HTTPException(401, "invalid or missing X-Ingest-Token")
 
 
 # --------------------------------------------------------------------------- #
@@ -202,6 +229,31 @@ def set_device_fault(device_id: str, body: FaultBody) -> dict[str, Any]:
     except ValueError:
         raise HTTPException(400, f"invalid fault {body.fault}")
     return {"device": device_id, "fault": body.fault}
+
+
+@app.post("/api/ingest")
+def ingest_batch(body: IngestBatch,
+                 x_ingest_token: Optional[str] = Header(default=None)) -> dict[str, Any]:
+    """Feed REAL field readings into sensors (edge agent -> engine -> HMI).
+
+    Each accepted reading sets its sensor to EXTERNAL/real source; the new value
+    appears on the HMI (and any enabled protocol) on the next tick. Protected by
+    X-Ingest-Token when SENECASIM_INGEST_TOKEN is configured.
+    """
+    _require_ingest_token(x_ingest_token)
+    accepted, unknown = [], []
+    for r in body.readings:
+        (accepted if runtime.engine.ingest(r.sensor_id, r.value) else unknown).append(r.sensor_id)
+    return {"accepted": accepted, "unknown": unknown}
+
+
+@app.post("/api/sensors/{sensor_id}/ingest")
+def ingest_one(sensor_id: str, body: ValueBody,
+               x_ingest_token: Optional[str] = Header(default=None)) -> dict[str, Any]:
+    _require_ingest_token(x_ingest_token)
+    if not runtime.engine.ingest(sensor_id, body.value):
+        raise HTTPException(404, f"unknown sensor {sensor_id}")
+    return {"sensor": sensor_id, "value": body.value, "source": "external"}
 
 
 @app.get("/api/monitor")

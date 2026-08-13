@@ -86,6 +86,8 @@ code { font-family: var(--mono); color: var(--accent); }
 .node-sub { font-size: 0.8rem; color: var(--accent); }
 .node.register { border-color: var(--accent); }
 .node.register.faulted { border-color: var(--danger); }
+.node.sensor.real { border-color: var(--ok); box-shadow: 0 0 8px rgba(55,200,113,0.35); }
+.node.sensor.real .node-title { color: var(--ok); }
 .node.plc { border-style: dashed; }
 .arrow { color: var(--muted); font-size: 1.2rem; }
 

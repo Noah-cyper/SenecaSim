@@ -18,6 +18,8 @@ services:
     environment:
       - SENECASIM_HOST=0.0.0.0
       - SENECASIM_PORT=8000
+      # Require this token on /api/ingest for real-signal pushes (edge agents).
+      - SENECASIM_INGEST_TOKEN=${SENECASIM_INGEST_TOKEN:-}
     ports:
       # Expose only what you need on the host. 8000 is optional if you reach the
       # backend solely through the tunnel. 5020 = Modbus TCP for LAN PLCs.

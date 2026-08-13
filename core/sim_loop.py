@@ -49,6 +49,10 @@ class SimulationEngine:
         self._latest: dict[tuple[str, str], Sample] = {}
         self._start_time = time.monotonic()
         self._sensor_start: dict[str, float] = {}
+        # EXTERNAL (real-signal) tracking: last ingest time + sensors we forced
+        # into comm_loss because their real signal went stale.
+        self._sensor_last_ingest: dict[str, float] = {}
+        self._stale_faulted: set[str] = set()
         self._task: Optional[asyncio.Task] = None
         self._running = False
         self._snapshot_cb: Optional[Callable[[list[Sample]], None]] = None
@@ -74,6 +78,8 @@ class SimulationEngine:
         }
         now = time.monotonic()
         self._sensor_start = {s.id: now for s in project.sensors}
+        self._sensor_last_ingest = {s.id: now for s in project.sensors}
+        self._stale_faulted.clear()
 
         for dev in project.devices:
             self._device_slave[dev.id] = dev.slave_id
@@ -139,7 +145,31 @@ class SimulationEngine:
             s.mode = mode
             if params is not None:
                 s.mode_params = params
+            if mode == SignalMode.EXTERNAL:
+                s.source = "external"
+                self._sensor_last_ingest[sensor_id] = time.monotonic()
             self._sensor_start[sensor_id] = time.monotonic()
+
+    def ingest(self, sensor_id: str, value: float) -> bool:
+        """Feed a REAL field reading into a sensor (edge agent -> HMI).
+
+        Sets the sensor to EXTERNAL/real source, records the arrival time (for
+        staleness detection) and clears any comm_loss we injected because the
+        signal had previously gone stale. Returns False if the sensor is unknown.
+        """
+        s = self._sensors.get(sensor_id)
+        if not s:
+            return False
+        s.value = value
+        s.source = "external"
+        if s.mode != SignalMode.EXTERNAL:
+            s.mode = SignalMode.EXTERNAL
+        self._sensor_last_ingest[sensor_id] = time.monotonic()
+        if sensor_id in self._stale_faulted:
+            self._stale_faulted.discard(sensor_id)
+            if s.fault == FaultState.COMM_LOSS:
+                s.fault = FaultState.NORMAL
+        return True
 
     def set_sensor_fault(self, sensor_id: str, fault: FaultState) -> None:
         s = self._sensors.get(sensor_id)
@@ -164,6 +194,15 @@ class SimulationEngine:
             else:
                 elapsed = now - self._sensor_start.get(sid, now)
                 sensor.value = update_sensor_value(sensor, elapsed)
+
+            # Real-signal staleness: an EXTERNAL sensor whose reading stops
+            # arriving becomes comm_loss, so the HMI and any PLC see a real
+            # dead-signal fault instead of a frozen last value.
+            if sensor.mode == SignalMode.EXTERNAL and sensor.stale_after_s > 0:
+                age = now - self._sensor_last_ingest.get(sid, now)
+                if age > sensor.stale_after_s and sensor.fault == FaultState.NORMAL:
+                    sensor.fault = FaultState.COMM_LOSS
+                    self._stale_faulted.add(sid)
 
         samples: list[Sample] = []
         for (dev_id, ch_id), cfg in self._channel_cfgs.items():

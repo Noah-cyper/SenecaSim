@@ -35,7 +35,7 @@ export function App() {
       <Banner snap={snap} />
       {!connected && <div className="disconnected-bar">Backend disconnected — start the FastAPI server (uvicorn backend.main:app).</div>}
       <main className="grid">
-        <Topology sensors={sensors} devices={devices} samples={samples} />
+        <Topology sensors={sensors} devices={devices} samples={samples} liveSensors={snap?.sensors ?? []} />
         <div className="two-col">
           <Parameters sensors={sensors} devices={devices} />
           <div className="stack">

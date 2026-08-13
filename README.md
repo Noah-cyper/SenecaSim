@@ -129,6 +129,16 @@ docs/            BUILD_SPEC.md, catalog PDF, device_registry.json (415 devices, 
 See **`docs/BUILD_SPEC.md`** for the full specification and
 **`docs/ARCHITECTURE.md`** for how the pieces fit together.
 
+## Deploy to the web / feed real signals
+
+- **`docs/DEPLOYMENT.md`** — publish the HMI with Docker + Cloudflare
+  (Tunnel → Worker proxy → Pages).
+- **`docs/REAL_SIGNALS.md`** — show **real** field signals on the web HMI: an edge
+  agent (`examples/edge_agent.py`) reads real hardware and pushes to
+  `POST /api/ingest`; the sensor flips to `external` mode and the topology node
+  turns green **● REAL Sensor (LIVE)**. The ingested value also drives the Modbus
+  register a real PLC reads.
+
 ## Safety
 
 `SIMULATION` vs `HARDWARE_IN_THE_LOOP` is always explicit and shown in the UI
