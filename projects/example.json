@@ -1,0 +1,76 @@
+{
+  "id": "example",
+  "name": "Example: pressure -> Z-8AI -> Modbus TCP (register 40001)",
+  "mode": "SIMULATION",
+  "devices": [
+    {
+      "id": "dev_z8ai",
+      "profile_ref": "SENECA/Z-8AI",
+      "name": "Z-8AI #1",
+      "slave_id": 1,
+      "comm_config": {},
+      "channels": [
+        {
+          "channel_id": "AI1",
+          "type": "analog_input",
+          "signal_type": "4-20mA",
+          "input_range": {
+            "min": 4.0,
+            "max": 20.0,
+            "unit": "mA"
+          },
+          "eng_range": {
+            "min": 0.0,
+            "max": 10.0,
+            "unit": "bar"
+          },
+          "scaling": "linear",
+          "raw_map": "scaled_from_input",
+          "raw_scale": 1000.0,
+          "raw_min": 0.0,
+          "raw_max": 65535.0,
+          "register": null,
+          "register_table": "holding",
+          "register_words": 1,
+          "register_encoding": "uint16",
+          "alarm_lo": null,
+          "alarm_hi": null,
+          "source_sensor_id": "sensor_pressure"
+        }
+      ],
+      "fault": "normal"
+    }
+  ],
+  "sensors": [
+    {
+      "id": "sensor_pressure",
+      "name": "Pressure sensor",
+      "quantity": "pressure",
+      "eng_unit": "bar",
+      "eng_min": 0.0,
+      "eng_max": 10.0,
+      "signal_type": "4-20mA",
+      "mode": "manual",
+      "mode_params": {},
+      "value": 0.0,
+      "fault": "normal"
+    }
+  ],
+  "connections": [
+    {
+      "sensor_id": "sensor_pressure",
+      "device_id": "dev_z8ai",
+      "channel_id": "AI1"
+    }
+  ],
+  "protocols": [
+    {
+      "kind": "modbus_tcp",
+      "enabled": false,
+      "host": "127.0.0.1",
+      "port": 5020
+    }
+  ],
+  "scenarios": [],
+  "network": {}
+}
