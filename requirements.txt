@@ -1,0 +1,15 @@
+# SenecaSim backend/engine dependencies (Python 3.11+)
+pymodbus==3.6.9      # real Modbus TCP/RTU server; pinned to the stable classic datastore API
+pyserial>=3.5        # Modbus RTU serial transport
+paho-mqtt>=1.6       # MQTT publisher
+fastapi>=0.111       # REST + WebSocket
+uvicorn>=0.30        # ASGI server
+websockets>=12.0     # WebSocket transport for uvicorn (/ws live values)
+pydantic>=2.7        # data models
+jsonschema>=4.20     # device profile validation
+# optional (OPC UA full implementation; adapter degrades gracefully if absent)
+# asyncua>=1.0
+# test-only
+pytest>=8.0
+pytest-asyncio>=0.23
+httpx>=0.27          # FastAPI TestClient
