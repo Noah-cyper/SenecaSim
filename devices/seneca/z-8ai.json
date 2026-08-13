@@ -1,0 +1,108 @@
+{
+  "schema_version": "1.0",
+  "manufacturer": "SENECA",
+  "model": "Z-8AI",
+  "category": "analog_io",
+  "verified": false,
+  "catalog_page": "38",
+  "power": { "supply_vdc": [10, 40], "supply_vac": [19, 28], "note": "unverified; headline spec from catalog only" },
+  "communication": ["RS485"],
+  "protocols": ["modbus_rtu", "modbus_tcp"],
+  "params": [
+    { "key": "slave_id", "type": "int", "min": 1, "max": 247, "default": 1 },
+    { "key": "baud", "type": "enum", "values": [9600, 19200, 38400, 115200], "default": 19200 },
+    { "key": "parity", "type": "enum", "values": ["none", "even", "odd"], "default": "even" },
+    { "key": "stop_bits", "type": "enum", "values": [1, 2], "default": 1 }
+  ],
+  "channels": [
+    {
+      "id": "AI1",
+      "type": "analog_input",
+      "signal_types": ["4-20mA", "0-20mA", "0-10V"],
+      "default_signal_type": "4-20mA",
+      "input_range": { "min": 4, "max": 20, "unit": "mA" },
+      "raw": { "min": 0, "max": 65535, "map": "scaled_from_input", "scale": 1000, "note": "MVP convention raw = mA*1000; verified:false until manual confirms" },
+      "engineering_default": { "min": 0, "max": 10, "unit": "bar" },
+      "scaling": "linear",
+      "modbus": { "register": 40001, "table": "holding", "words": 1, "encoding": "uint16" }
+    },
+    {
+      "id": "AI2",
+      "type": "analog_input",
+      "signal_types": ["4-20mA", "0-20mA", "0-10V"],
+      "default_signal_type": "4-20mA",
+      "input_range": { "min": 4, "max": 20, "unit": "mA" },
+      "raw": { "min": 0, "max": 65535, "map": "scaled_from_input", "scale": 1000 },
+      "engineering_default": { "min": 0, "max": 100, "unit": "%" },
+      "scaling": "linear",
+      "modbus": { "register": 40002, "table": "holding", "words": 1, "encoding": "uint16" }
+    },
+    {
+      "id": "AI3",
+      "type": "analog_input",
+      "signal_types": ["4-20mA", "0-20mA", "0-10V"],
+      "default_signal_type": "4-20mA",
+      "input_range": { "min": 4, "max": 20, "unit": "mA" },
+      "raw": { "min": 0, "max": 65535, "map": "scaled_from_input", "scale": 1000 },
+      "engineering_default": { "min": 0, "max": 100, "unit": "%" },
+      "scaling": "linear",
+      "modbus": { "register": 40003, "table": "holding", "words": 1, "encoding": "uint16" }
+    },
+    {
+      "id": "AI4",
+      "type": "analog_input",
+      "signal_types": ["4-20mA", "0-20mA", "0-10V"],
+      "default_signal_type": "4-20mA",
+      "input_range": { "min": 4, "max": 20, "unit": "mA" },
+      "raw": { "min": 0, "max": 65535, "map": "scaled_from_input", "scale": 1000 },
+      "engineering_default": { "min": 0, "max": 100, "unit": "%" },
+      "scaling": "linear",
+      "modbus": { "register": 40004, "table": "holding", "words": 1, "encoding": "uint16" }
+    },
+    {
+      "id": "AI5",
+      "type": "analog_input",
+      "signal_types": ["4-20mA", "0-20mA", "0-10V"],
+      "default_signal_type": "4-20mA",
+      "input_range": { "min": 4, "max": 20, "unit": "mA" },
+      "raw": { "min": 0, "max": 65535, "map": "scaled_from_input", "scale": 1000 },
+      "engineering_default": { "min": 0, "max": 100, "unit": "%" },
+      "scaling": "linear",
+      "modbus": { "register": 40005, "table": "holding", "words": 1, "encoding": "uint16" }
+    },
+    {
+      "id": "AI6",
+      "type": "analog_input",
+      "signal_types": ["4-20mA", "0-20mA", "0-10V"],
+      "default_signal_type": "4-20mA",
+      "input_range": { "min": 4, "max": 20, "unit": "mA" },
+      "raw": { "min": 0, "max": 65535, "map": "scaled_from_input", "scale": 1000 },
+      "engineering_default": { "min": 0, "max": 100, "unit": "%" },
+      "scaling": "linear",
+      "modbus": { "register": 40006, "table": "holding", "words": 1, "encoding": "uint16" }
+    },
+    {
+      "id": "AI7",
+      "type": "analog_input",
+      "signal_types": ["4-20mA", "0-20mA", "0-10V"],
+      "default_signal_type": "4-20mA",
+      "input_range": { "min": 4, "max": 20, "unit": "mA" },
+      "raw": { "min": 0, "max": 65535, "map": "scaled_from_input", "scale": 1000 },
+      "engineering_default": { "min": 0, "max": 100, "unit": "%" },
+      "scaling": "linear",
+      "modbus": { "register": 40007, "table": "holding", "words": 1, "encoding": "uint16" }
+    },
+    {
+      "id": "AI8",
+      "type": "analog_input",
+      "signal_types": ["4-20mA", "0-20mA", "0-10V"],
+      "default_signal_type": "4-20mA",
+      "input_range": { "min": 4, "max": 20, "unit": "mA" },
+      "raw": { "min": 0, "max": 65535, "map": "scaled_from_input", "scale": 1000 },
+      "engineering_default": { "min": 0, "max": 100, "unit": "%" },
+      "scaling": "linear",
+      "modbus": { "register": 40008, "table": "holding", "words": 1, "encoding": "uint16" }
+    }
+  ],
+  "fault_states": ["normal", "disconnected", "zero", "under_range", "over_range", "short_circuit", "device_offline"]
+}

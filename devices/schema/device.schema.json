@@ -1,0 +1,105 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://senecasim/devices/device.schema.json",
+  "title": "Device Profile",
+  "description": "Manufacturer-independent device profile. The engine builds a working virtual device from this data alone; no per-model code is permitted.",
+  "type": "object",
+  "required": ["schema_version", "manufacturer", "model", "category", "verified", "channels"],
+  "additionalProperties": true,
+  "properties": {
+    "schema_version": { "type": "string" },
+    "manufacturer": { "type": "string" },
+    "model": { "type": "string" },
+    "category": {
+      "type": "string",
+      "description": "Engine archetype. Drives generic behaviour only, never model-specific branches.",
+      "enum": [
+        "analog_io", "digital_io", "temperature", "energy_meter", "converter",
+        "current_transducer", "rtu_cpu", "panel_instrument", "gateway",
+        "datalogger_iiot", "radiomodem", "unclassified"
+      ]
+    },
+    "verified": {
+      "type": "boolean",
+      "description": "true only when register map/scaling confirmed against the device manual."
+    },
+    "catalog_page": { "type": ["string", "integer"] },
+    "power": { "type": "object" },
+    "communication": { "type": "array", "items": { "type": "string" } },
+    "protocols": {
+      "type": "array",
+      "items": { "type": "string", "enum": ["modbus_rtu", "modbus_tcp", "mqtt", "opcua", "profinet", "ethernet_ip", "iec61850", "mbus"] }
+    },
+    "params": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["key", "type"],
+        "properties": {
+          "key": { "type": "string" },
+          "type": { "type": "string", "enum": ["int", "float", "enum", "bool", "string"] },
+          "min": { "type": "number" },
+          "max": { "type": "number" },
+          "values": { "type": "array" },
+          "default": {}
+        }
+      }
+    },
+    "channels": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "type"],
+        "additionalProperties": true,
+        "properties": {
+          "id": { "type": "string" },
+          "type": {
+            "type": "string",
+            "enum": ["analog_input", "analog_output", "digital_input", "digital_output", "relay", "temperature_input", "pulse_input"]
+          },
+          "signal_types": { "type": "array", "items": { "type": "string" } },
+          "default_signal_type": { "type": "string" },
+          "input_range": {
+            "type": "object",
+            "properties": {
+              "min": { "type": "number" },
+              "max": { "type": "number" },
+              "unit": { "type": "string" }
+            }
+          },
+          "raw": {
+            "type": "object",
+            "description": "physical-signal -> raw integer mapping",
+            "properties": {
+              "min": { "type": "number" },
+              "max": { "type": "number" },
+              "map": { "type": "string", "enum": ["linear_from_input", "scaled_from_input", "passthrough"] },
+              "scale": { "type": "number", "description": "raw = physical * scale (for scaled_from_input)" }
+            }
+          },
+          "engineering_default": {
+            "type": "object",
+            "properties": {
+              "min": { "type": "number" },
+              "max": { "type": "number" },
+              "unit": { "type": "string" }
+            }
+          },
+          "scaling": { "type": "string", "enum": ["linear"] },
+          "modbus": {
+            "type": "object",
+            "required": ["register", "table"],
+            "properties": {
+              "register": { "type": "integer" },
+              "table": { "type": "string", "enum": ["holding", "input", "coil", "discrete"] },
+              "words": { "type": "integer", "minimum": 1, "default": 1 },
+              "encoding": { "type": "string", "enum": ["uint16", "int16", "uint32", "int32", "float32", "bool"] }
+            }
+          }
+        }
+      }
+    },
+    "fault_states": { "type": "array", "items": { "type": "string" } }
+  }
+}
