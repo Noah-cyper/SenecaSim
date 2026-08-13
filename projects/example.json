@@ -1,6 +1,6 @@
 {
   "id": "example",
-  "name": "Example: pressure -> Z-8AI -> Modbus TCP (register 40001)",
+  "name": "Example: Z-8AI with SCADA endpoints ready (Ethernet / RS485 / MQTT / OPC UA)",
   "mode": "SIMULATION",
   "devices": [
     {
@@ -53,7 +53,9 @@
       "mode": "manual",
       "mode_params": {},
       "value": 0.0,
-      "fault": "normal"
+      "fault": "normal",
+      "stale_after_s": 0.0,
+      "source": "virtual"
     }
   ],
   "connections": [
@@ -67,8 +69,34 @@
     {
       "kind": "modbus_tcp",
       "enabled": false,
-      "host": "127.0.0.1",
+      "host": "0.0.0.0",
       "port": 5020
+    },
+    {
+      "kind": "modbus_rtu",
+      "enabled": false,
+      "port": "/dev/ttyUSB0",
+      "baud": 19200,
+      "parity": "E",
+      "stop_bits": 1,
+      "data_bits": 8
+    },
+    {
+      "kind": "mqtt",
+      "enabled": false,
+      "host": "localhost",
+      "port": 1883,
+      "username": null,
+      "password": null,
+      "tls": false,
+      "topic": "senecasim/{device}/{channel}",
+      "payload_template": {}
+    },
+    {
+      "kind": "opcua",
+      "enabled": false,
+      "endpoint": "opc.tcp://0.0.0.0:4840/senecasim/",
+      "namespace": "http://senecasim"
     }
   ],
   "scenarios": [],

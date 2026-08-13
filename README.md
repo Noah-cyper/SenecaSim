@@ -138,6 +138,10 @@ See **`docs/BUILD_SPEC.md`** for the full specification and
   `POST /api/ingest`; the sensor flips to `external` mode and the topology node
   turns green **● REAL Sensor (LIVE)**. The ingested value also drives the Modbus
   register a real PLC reads.
+- **`docs/SCADA_ENDPOINTS.md`** — the four SCADA-facing connection ports
+  (Ethernet · Modbus TCP, RS485 · Modbus RTU, MQTT, OPC UA) are kept **ready**;
+  arm one and point your SCADA at the address the HMI shows. The HMI reports each
+  port's state and **how many clients are connected** ("connect the two ports").
 
 ## Safety
 

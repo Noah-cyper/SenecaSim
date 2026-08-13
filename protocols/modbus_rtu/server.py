@@ -70,8 +70,15 @@ class ModbusRtuAdapter(ModbusDatastoreAdapter):
         self._serve_task = None
 
     def status(self) -> AdapterStatus:
+        frame = f"{self.data_bits}{self.parity}{self.stop_bits}"
         return AdapterStatus(
             kind=self.kind, running=self._running, enabled=self._running,
-            detail=f"rtu://{self.port}@{self.baud} {self.data_bits}{self.parity}{self.stop_bits}",
-            extra={"error": self._error, "slaves": sorted(self._slaves.keys())},
+            detail=f"rtu://{self.port}@{self.baud} {frame}",
+            extra={
+                "transport": "RS485",
+                "address": f"{self.port} @ {self.baud} {frame}",
+                "unit_ids": sorted(self._slaves.keys()),
+                "error": self._error,
+                "hint": "Wire your SCADA RS485 master to this serial port (same baud/parity, matching slave id).",
+            },
         )

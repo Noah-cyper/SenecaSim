@@ -56,9 +56,24 @@ class ModbusTcpAdapter(ModbusDatastoreAdapter):
         if self._server is not None:
             self._server.context = self._context
 
+    def _client_count(self) -> int:
+        if self._server is None:
+            return 0
+        try:
+            return len(getattr(self._server, "active_connections", {}) or {})
+        except Exception:
+            return 0
+
     def status(self) -> AdapterStatus:
         return AdapterStatus(
             kind=self.kind, running=self._running, enabled=self._running,
             detail=f"tcp://{self.host}:{self.port}",
-            extra={"slaves": sorted(self._slaves.keys()), "offline": sorted(self._offline)},
+            clients=self._client_count(),
+            extra={
+                "transport": "Ethernet",
+                "address": f"{self.host}:{self.port}",
+                "unit_ids": sorted(self._slaves.keys()),
+                "offline": sorted(self._offline),
+                "hint": "Point your SCADA/PLC Modbus TCP master here (unit/slave id + register).",
+            },
         )

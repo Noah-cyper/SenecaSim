@@ -95,6 +95,13 @@ class OpcUaAdapter(ProtocolAdapter):
     def status(self) -> AdapterStatus:
         return AdapterStatus(
             kind=self.kind, running=self._running, enabled=self._running,
-            detail=f"{self.endpoint} (asyncua={'yes' if _HAVE_ASYNCUA else 'scaffold'})",
-            extra={"have_asyncua": _HAVE_ASYNCUA, "nodes": list(self.node_map().keys())},
+            detail=self.endpoint,
+            extra={
+                "transport": "Ethernet",
+                "address": self.endpoint,
+                "have_asyncua": _HAVE_ASYNCUA,
+                "mode": "server" if _HAVE_ASYNCUA else "scaffold",
+                "nodes": list(self.node_map().keys()),
+                "hint": "Connect your SCADA OPC UA client to this endpoint URL.",
+            },
         )

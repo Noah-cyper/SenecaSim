@@ -125,4 +125,20 @@ select { background: var(--panel-2); color: var(--text); border: 1px solid var(-
 .dot.off { background: var(--muted); }
 .proto-detail { font-size: 0.72rem; color: var(--muted); margin-bottom: 8px; word-break: break-all; }
 
+/* Connection endpoints (SCADA-facing) */
+.ep-list { display: flex; flex-direction: column; gap: 10px; }
+.ep-card { background: var(--panel-2); border: 1px solid var(--line); border-radius: 8px; padding: 10px 12px; }
+.ep-card.armed { border-color: var(--ok); box-shadow: 0 0 8px rgba(55,200,113,0.25); }
+.ep-head { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+.ep-name { font-weight: 700; }
+.ep-transport { margin-left: 8px; font-size: 0.7rem; color: var(--muted); border: 1px solid var(--line); border-radius: 6px; padding: 1px 6px; }
+.ep-state { font-size: 0.75rem; font-weight: 700; }
+.ep-state.on { color: var(--ok); }
+.ep-state.off { color: var(--muted); }
+.ep-addr { margin: 8px 0; padding: 6px 8px; background: rgba(0,0,0,0.25); border-radius: 6px; font-size: 0.82rem; word-break: break-all; color: var(--accent); }
+.ep-units { color: var(--muted); }
+.ep-foot { display: flex; justify-content: space-between; align-items: center; }
+.ep-clients { font-size: 0.78rem; color: var(--muted); }
+.ep-hint { margin-top: 8px; font-size: 0.72rem; color: var(--muted); }
+
 .foot { padding: 14px 18px; color: var(--muted); font-size: 0.8rem; border-top: 1px solid var(--line); }

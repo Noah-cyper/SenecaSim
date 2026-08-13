@@ -115,6 +115,14 @@ class MqttAdapter(ProtocolAdapter):
     def status(self) -> AdapterStatus:
         return AdapterStatus(
             kind=self.kind, running=self._running, enabled=self._running,
-            detail=f"mqtt://{self.host}:{self.port} connected={self._connected}",
-            extra={"have_paho": _HAVE_PAHO, "connected": self._connected},
+            detail=f"mqtt://{self.host}:{self.port}",
+            clients=1 if self._connected else 0,
+            extra={
+                "transport": "Ethernet",
+                "address": f"{self.host}:{self.port}",
+                "topic": self.topic,
+                "have_paho": _HAVE_PAHO,
+                "connected": self._connected,
+                "hint": "Subscribe your SCADA/cloud to this broker + topic (SenecaSim publishes JSON).",
+            },
         )

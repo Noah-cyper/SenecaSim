@@ -25,7 +25,7 @@ INGEST_TOKEN = os.environ.get("SENECASIM_INGEST_TOKEN")
 from backend.runtime import Runtime
 from backend.store import ProjectStore
 from core.device_engine.profiles import load_all_profiles
-from core.example_project import build_mvp_project
+from core.example_project import build_default_project
 from core.models import FaultState, Project, ProjectMode, SignalMode
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
@@ -97,7 +97,7 @@ async def _broadcast_loop() -> None:
 
 @app.on_event("startup")
 async def _startup() -> None:
-    project = store.load("mvp") or build_mvp_project(port=5020, enabled=False)
+    project = store.load("default") or build_default_project()
     runtime.load(project)
     runtime.start_engine()
     app.state.bcast = asyncio.create_task(_broadcast_loop())
