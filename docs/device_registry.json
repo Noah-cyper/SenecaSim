@@ -1,0 +1,3602 @@
+{
+  "source": "docs/cg_2410_en_ps.pdf (SENECA General Catalog)",
+  "note": "LAYER 1 registry auto-extracted from the catalog alphabetical index. Headline specs only; per-device Modbus register maps must be filled from individual manuals. All entries verified=false until confirmed.",
+  "total_index_entries": 595,
+  "total_devices": 415,
+  "by_archetype": {
+    "energy_meter": 73,
+    "converter": 71,
+    "unclassified": 54,
+    "current_transducer": 37,
+    "rtu_cpu": 35,
+    "temperature": 35,
+    "panel_instrument": 31,
+    "digital_io": 21,
+    "gateway": 21,
+    "datalogger_iiot": 17,
+    "analog_io": 15,
+    "radiomodem": 5
+  },
+  "devices": [
+    {
+      "model": "K400CL",
+      "description": "25VAC/36VDC surge protection device, C1/2/3/D1 for analog and digital signals",
+      "catalog_page": "236",
+      "archetype": "analog_io",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "R-4AO-8DIDO",
+      "description": "4 analog output / 8 digital input/output module, ModBUS (2 ETH)",
+      "catalog_page": "30",
+      "archetype": "analog_io",
+      "protocols": [
+        "modbus_rtu"
+      ],
+      "verified": false
+    },
+    {
+      "model": "R-4AO-8DIDO-P",
+      "description": "4 analog output / 8 digital input/output module, Profinet IO (2 ETH)",
+      "catalog_page": "34",
+      "archetype": "analog_io",
+      "protocols": [
+        "profinet"
+      ],
+      "verified": false
+    },
+    {
+      "model": "R-8AI-8DIDO-2",
+      "description": "8 analog input / 8 digital input/output module, Modbus (2 ETH)",
+      "catalog_page": "30",
+      "archetype": "analog_io",
+      "protocols": [
+        "modbus_rtu"
+      ],
+      "verified": false
+    },
+    {
+      "model": "R-8AI-8DIDO-2-P",
+      "description": "8 analog input / 8 digital input/output module, Profinet IO (2 ETH)",
+      "catalog_page": "34",
+      "archetype": "analog_io",
+      "protocols": [
+        "profinet"
+      ],
+      "verified": false
+    },
+    {
+      "model": "R-GWR-IP-1",
+      "description": "Industrial LoRa sensor with analog/digital input",
+      "catalog_page": "130",
+      "archetype": "analog_io",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "R-GWR-S-1",
+      "description": "Home automation LoRa sensor with analog/digital input and flood detection",
+      "catalog_page": "130",
+      "archetype": "analog_io",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "S311AK-4-L",
+      "description": "4-digit analog input indicator, 10-40 Vdc, 19-28 Vac",
+      "catalog_page": "241",
+      "archetype": "analog_io",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "S311AK-4-L-IP66",
+      "description": "4-digit analog input indicator, 10-40 Vdc, 19-28 Vac, IP66",
+      "catalog_page": "241",
+      "archetype": "analog_io",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "S311AK-4-L-IP66D",
+      "description": "Indicator 4-digit analog input, 10-40 Vdc, 19-28 Vac, IP66 (x2)",
+      "catalog_page": "241",
+      "archetype": "analog_io",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "S311G-4-H",
+      "description": "Indicator 4-digit universal analog input generator, 80-265 Vac",
+      "catalog_page": "240",
+      "archetype": "analog_io",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "S312A-4-H-4R",
+      "description": "Universal analog indicator with 4-digit display",
+      "catalog_page": "241",
+      "archetype": "analog_io",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "S312A-4-L-4R",
+      "description": "Universal analog indicator with 4-digit display",
+      "catalog_page": "241",
+      "archetype": "analog_io",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "ZE-2AI-P",
+      "description": "2 analog input module, Profinet IO",
+      "catalog_page": "35",
+      "archetype": "analog_io",
+      "protocols": [
+        "profinet"
+      ],
+      "verified": false
+    },
+    {
+      "model": "ZE-4DI-2AI-2DO-P",
+      "description": "Mixed module 2 analog inputs, 2 digital outputs, 4 digital inputs, Profinet IO",
+      "catalog_page": "35",
+      "archetype": "analog_io",
+      "protocols": [
+        "profinet"
+      ],
+      "verified": false
+    },
+    {
+      "model": "COMPOSITOR",
+      "description": "Fiber optic converter configuration and test tool",
+      "catalog_page": "124",
+      "archetype": "converter",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "K109LV",
+      "description": "Isolated shunt converter, 24 Vdc, 6.2 mm",
+      "catalog_page": "218",
+      "archetype": "converter",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "K109PT",
+      "description": "Isolated PT100/V-mA optoisolated converter, 24 Vdc, 6.2 mm",
+      "catalog_page": "219",
+      "archetype": "converter",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "K109PT-HPC",
+      "description": "High precision isolated PT100/V-mA optoisolated converter, 24 Vdc, 6.2 mm",
+      "catalog_page": "219",
+      "archetype": "converter",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "K109PT1000",
+      "description": "Isolated PT1000/V-mA optoisolated converter, 24 Vdc, 6.2 mm",
+      "catalog_page": "219",
+      "archetype": "converter",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "K109S",
+      "description": "Galvanic isolator - powered, 24 Vdc, 6.2 mm",
+      "catalog_page": "218",
+      "archetype": "converter",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "K109TC",
+      "description": "TC/V-mA isolated converter - powered 24 Vdc, 6.2 mm",
+      "catalog_page": "219",
+      "archetype": "converter",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "K109UI",
+      "description": "V-mA/V-mA isolated converter - powered 24 Vdc, 6.2 mm",
+      "catalog_page": "218",
+      "archetype": "converter",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "K111",
+      "description": "Frequency threshold with 2 isolated outputs",
+      "catalog_page": "220",
+      "archetype": "converter",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "K111-C",
+      "description": "Frequency threshold with 2 isolated outputs - configured",
+      "catalog_page": "220",
+      "archetype": "converter",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "K111D",
+      "description": "Frequency divider/repeater with two isolated outputs",
+      "catalog_page": "220",
+      "archetype": "converter",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "K111D-C",
+      "description": "Frequency divider/repeater with two isolated outputs - configured",
+      "catalog_page": "220",
+      "archetype": "converter",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "K112",
+      "description": "Dual-channel isolated digital coupler",
+      "catalog_page": "220",
+      "archetype": "converter",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "K120RTD",
+      "description": "Non-isolated loop-powered RTD converter, 4..20mA",
+      "catalog_page": "219",
+      "archetype": "converter",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "K120RTD-C",
+      "description": "Non-isolated loop-powered RTD converter - configured",
+      "catalog_page": "219",
+      "archetype": "converter",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "K121",
+      "description": "Loop-powered universal optoisolated converter, Atex Zone 2",
+      "catalog_page": "218",
+      "archetype": "converter",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "K121-C",
+      "description": "Loop-powered universal optoisolated converter, Atex Zone 2, preconfigured",
+      "catalog_page": "218",
+      "archetype": "converter",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "R-SG3",
+      "description": "Strain gauge converter module Modbus TCP-IP / Modbus RTU",
+      "catalog_page": "29",
+      "archetype": "converter",
+      "protocols": [
+        "modbus_tcp",
+        "modbus_rtu"
+      ],
+      "verified": false
+    },
+    {
+      "model": "R-SG3-P",
+      "description": "Strain gauge converter module Profinet IO",
+      "catalog_page": "29",
+      "archetype": "converter",
+      "protocols": [
+        "profinet"
+      ],
+      "verified": false
+    },
+    {
+      "model": "S107P",
+      "description": "Portable RS232-RS485/422 serial converter",
+      "catalog_page": "119",
+      "archetype": "converter",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "S107USB",
+      "description": "Portable USB/RS485 Serial Converter",
+      "catalog_page": "119",
+      "archetype": "converter",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "S109REG-1-ST",
+      "description": "Pt100 / V-I isolating converter, powered 115 / 230 Vac",
+      "catalog_page": "224",
+      "archetype": "converter",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "S109REG-1-X7",
+      "description": "V-I / V-I isolating converter, input up to 200 Vdc",
+      "catalog_page": "224",
+      "archetype": "converter",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "S109S-1-ST",
+      "description": "4-20 mA loop isolator, powered 115 / 230 Vac",
+      "catalog_page": "224",
+      "archetype": "converter",
+      "protocols": [
+        "analog"
+      ],
+      "verified": false
+    },
+    {
+      "model": "S117P1",
+      "description": "RS232-TTL-RS485/USB serial converter",
+      "catalog_page": "119",
+      "archetype": "converter",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "S170-1-ST",
+      "description": "Signal duplicator converter, powered 115/230 Vac",
+      "catalog_page": "225",
+      "archetype": "converter",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "S201RC-LP",
+      "description": "Loop-powered current converter for sensors Sensors",
+      "catalog_page": "189",
+      "archetype": "converter",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "S232-FO-MONO-DL",
+      "description": "RS232 to single-mode fiber converter, double loop",
+      "catalog_page": "123",
+      "archetype": "converter",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "S232-FO-MONO-SL",
+      "description": "RS232 to single-mode fiber converter, single loop",
+      "catalog_page": "123",
+      "archetype": "converter",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "S232-FO-MULTI-DL",
+      "description": "Multi-drop fiber optic to RS232 converter, double loop",
+      "catalog_page": "123",
+      "archetype": "converter",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "S232-FO-MULTI-SL",
+      "description": "Multi-drop fiber optic to RS232 converter, single loop",
+      "catalog_page": "123",
+      "archetype": "converter",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "S485-FO-MONO-DL",
+      "description": "RS485 converter in single-mode fiber double loop",
+      "catalog_page": "123",
+      "archetype": "converter",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "S485-FO-MONO-SL",
+      "description": "RS485 converter in single-mode fiber single loop",
+      "catalog_page": "123",
+      "archetype": "converter",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "S485-FO-MULTI-DL",
+      "description": "RS485 double loop copper/fiber converter",
+      "catalog_page": "123",
+      "archetype": "converter",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "S485-FO-MULTI-SL",
+      "description": "RS485 single loop copper/fiber converter",
+      "catalog_page": "123",
+      "archetype": "converter",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "SCAN-FO-MONO-DL",
+      "description": "CAN converter in single-mode fiber double loop",
+      "catalog_page": "123",
+      "archetype": "converter",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "SCAN-FO-MONO-SL",
+      "description": "CAN converter in single-mode fiber single loop",
+      "catalog_page": "123",
+      "archetype": "converter",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "SCAN-FO-MULTI-DL",
+      "description": "CAN converter in multimode fiber double loop",
+      "catalog_page": "123",
+      "archetype": "converter",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "SCAN-FO-MULTI-SL",
+      "description": "CAN converter in multimode fiber single loop",
+      "catalog_page": "123",
+      "archetype": "converter",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "SETH-FO-MONO-DL",
+      "description": "Ethernet converter in single-mode fiber double loop",
+      "catalog_page": "123",
+      "archetype": "converter",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "SETH-FO-MONO-SL",
+      "description": "Ethernet converter in single-mode fiber single loop",
+      "catalog_page": "123",
+      "archetype": "converter",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "SETH-FO-MULTI-DL",
+      "description": "Ethernet converter in multimode fiber double loop",
+      "catalog_page": "123",
+      "archetype": "converter",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "SETH-FO-MULTI-SL",
+      "description": "Ethernet converter in multimode fiber single loop",
+      "catalog_page": "123",
+      "archetype": "converter",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "T120",
+      "description": "Two-wire loop-powered transmitter for Pt100 and Ni100",
+      "catalog_page": "228",
+      "archetype": "converter",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "T120-C",
+      "description": "Two-wire loop-powered transmitter for Pt100 and Ni100 calibrated",
+      "catalog_page": "228",
+      "archetype": "converter",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "T121",
+      "description": "Standard isolated universal temperature transmitter",
+      "catalog_page": "228",
+      "archetype": "converter",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "T121-C",
+      "description": "Calibrated isolated universal temperature transmitter",
+      "catalog_page": "228",
+      "archetype": "converter",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "USB-ISO",
+      "description": "Galvanic isolator USB",
+      "catalog_page": "119",
+      "archetype": "converter",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "Z-4AI-D",
+      "description": "A/D converter with 4 analog inputs, 24 Vac/dc",
+      "catalog_page": "205",
+      "archetype": "converter",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "Z-4RTD2",
+      "description": "4 RTD inputs module / RS485 - ModBUS RTU, 6-way isolation, 14-bit",
+      "catalog_page": "25",
+      "archetype": "converter",
+      "protocols": [
+        "modbus_rtu"
+      ],
+      "verified": false
+    },
+    {
+      "model": "Z-4RTD2-SI",
+      "description": "4 RTD inputs module / RS485 - ModBUS RTU, 3-way isolation, 24-bit",
+      "catalog_page": "25",
+      "archetype": "converter",
+      "protocols": [
+        "modbus_rtu"
+      ],
+      "verified": false
+    },
+    {
+      "model": "Z-4TC-D",
+      "description": "A/D converter with 4 thermocouples, 24 Vac/dc",
+      "catalog_page": "205",
+      "archetype": "converter",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "Z102",
+      "description": "Potentiometric converter, 24 Vac/dc",
+      "catalog_page": "204",
+      "archetype": "converter",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "Z104",
+      "description": "V – I / frequency converter, 24 Vac/dc",
+      "catalog_page": "209",
+      "archetype": "converter",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "Z107",
+      "description": "RS232 – RS485/422 serial converter, 24 Vac/dc",
+      "catalog_page": "118",
+      "archetype": "converter",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "Z109REG",
+      "description": "Standard universal converter, 24 Vac/dc",
+      "catalog_page": "202",
+      "archetype": "converter",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "Z109REG-BP",
+      "description": "Universal converter with bipolar V / I output",
+      "catalog_page": "203",
+      "archetype": "converter",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "Z109REG2-H",
+      "description": "Universal converter with extended range, 85-265 Vac/dc",
+      "catalog_page": "202",
+      "archetype": "converter",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "Z109S",
+      "description": "Galvanic isolator for 4-20 mA loop",
+      "catalog_page": "203",
+      "archetype": "converter",
+      "protocols": [
+        "analog"
+      ],
+      "verified": false
+    },
+    {
+      "model": "Z109S-DI",
+      "description": "High-isolation galvanic isolator for current loop",
+      "catalog_page": "203",
+      "archetype": "converter",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "Z110D",
+      "description": "Self-powered bichannel galvanic isolator for 4-20 mA loop",
+      "catalog_page": "204",
+      "archetype": "converter",
+      "protocols": [
+        "analog"
+      ],
+      "verified": false
+    },
+    {
+      "model": "Z110S",
+      "description": "Self-powered single-channel galvanic isolator for 4-20 mA loop",
+      "catalog_page": "204",
+      "archetype": "converter",
+      "protocols": [
+        "analog"
+      ],
+      "verified": false
+    },
+    {
+      "model": "Z111",
+      "description": "Frequency/V – I converter, 24 Vac/dc",
+      "catalog_page": "209",
+      "archetype": "converter",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "Z113-1",
+      "description": "Double alarm threshold with universal input and relay output",
+      "catalog_page": "208",
+      "archetype": "converter",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "Z201",
+      "description": "5-10 Aac/V-I converter, powered 10-40 Vdc, 19-28 Vac",
+      "catalog_page": "206",
+      "archetype": "converter",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "Z201-H",
+      "description": "5-10 Aac/V-I converter, powered 85-265 Vac/dc",
+      "catalog_page": "206",
+      "archetype": "converter",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "Z202",
+      "description": "0..500 Vac/V-I converter, powered 10-40 Vdc, 19-28 Vac",
+      "catalog_page": "206",
+      "archetype": "converter",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "Z202-H",
+      "description": "0..500 Vac/V-I converter, powered 85-265 Vac/dc",
+      "catalog_page": "207",
+      "archetype": "converter",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "Z204-1",
+      "description": "Vac/dc TRMS converter with analog output and ModBus",
+      "catalog_page": "207",
+      "archetype": "converter",
+      "protocols": [
+        "modbus_rtu"
+      ],
+      "verified": false
+    },
+    {
+      "model": "ZE-SG3",
+      "description": "Strain gauge converter module ModBUS RTU / TCP-IP",
+      "catalog_page": "28",
+      "archetype": "converter",
+      "protocols": [
+        "modbus_rtu"
+      ],
+      "verified": false
+    },
+    {
+      "model": "ZE-SG3-P",
+      "description": "Strain gauge converter module Profinet IO",
+      "catalog_page": "35",
+      "archetype": "converter",
+      "protocols": [
+        "profinet"
+      ],
+      "verified": false
+    },
+    {
+      "model": "RC-V250-100",
+      "description": "Rogowski Sensor 100mV/kA - 50/60Hz Ø 65 mm",
+      "catalog_page": "136",
+      "archetype": "current_transducer",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "T201",
+      "description": "AC current transducer 0..40Aac, 8 scales, output 4-20mA, D 12mm, loop powered",
+      "catalog_page": "178",
+      "archetype": "current_transducer",
+      "protocols": [
+        "analog"
+      ],
+      "verified": false
+    },
+    {
+      "model": "T201DC",
+      "description": "DC current transducer 0..40Adc, 8 scales, output 4-20mA, D 12mm, loop powered (patented technology)",
+      "catalog_page": "178",
+      "archetype": "current_transducer",
+      "protocols": [
+        "analog"
+      ],
+      "verified": false
+    },
+    {
+      "model": "T201DC100",
+      "description": "DC current transducer 100 Adc, 8 scales, output 4-20mA, D 12mm, for 4-20mA current loop",
+      "catalog_page": "178",
+      "archetype": "current_transducer",
+      "protocols": [
+        "analog"
+      ],
+      "verified": false
+    },
+    {
+      "model": "T201DCH",
+      "description": "Hall effect current transducer 0-25/50A (AC/DC), output 0-10Vdc, D12mm TRMS",
+      "catalog_page": "179",
+      "archetype": "current_transducer",
+      "protocols": [
+        "analog"
+      ],
+      "verified": false
+    },
+    {
+      "model": "T201DCH100",
+      "description": "Hall effect current transformer 0-50/100A (AC/DC), bipolar output 0-10 Vdc, D12mm TRMS",
+      "catalog_page": "179",
+      "archetype": "current_transducer",
+      "protocols": [
+        "analog"
+      ],
+      "verified": false
+    },
+    {
+      "model": "T201DCH100-LP",
+      "description": "Hall effect current transducer (±100 Aac/dc), TRMS with 4-20 mA loop powered output",
+      "catalog_page": "180",
+      "archetype": "current_transducer",
+      "protocols": [
+        "analog"
+      ],
+      "verified": false
+    },
+    {
+      "model": "T201DCH100-M",
+      "description": "Hall effect current transducer (±100 Aac/dc), TRMS with 0-10V output, ModBUS",
+      "catalog_page": "181",
+      "archetype": "current_transducer",
+      "protocols": [
+        "modbus_rtu",
+        "analog"
+      ],
+      "verified": false
+    },
+    {
+      "model": "T201DCH100-MU",
+      "description": "Hall effect current transducer (±100 Aac/dc), TRMS with analog or alarm output, ModBUS and USB interface",
+      "catalog_page": "182",
+      "archetype": "current_transducer",
+      "protocols": [
+        "modbus_rtu"
+      ],
+      "verified": false
+    },
+    {
+      "model": "T201DCH100-OPEN",
+      "description": "Openable current transformer with input up to 100 Aac/dc, output 0-10 V",
+      "catalog_page": "183",
+      "archetype": "current_transducer",
+      "protocols": [
+        "analog"
+      ],
+      "verified": false
+    },
+    {
+      "model": "T201DCH300",
+      "description": "Hall effect current transducer 0-150/300A (AC/DC), bipolar output 0-10 Vdc, D12mm TRMS",
+      "catalog_page": "179",
+      "archetype": "current_transducer",
+      "protocols": [
+        "analog"
+      ],
+      "verified": false
+    },
+    {
+      "model": "T201DCH300-LP",
+      "description": "Hall effect current transducer (±300 Aac/dc), TRMS with 4-20 mA loop powered output",
+      "catalog_page": "180",
+      "archetype": "current_transducer",
+      "protocols": [
+        "analog"
+      ],
+      "verified": false
+    },
+    {
+      "model": "T201DCH300-M",
+      "description": "Hall effect current transducer (±300 Aac/dc), TRMS with 0-10V output, ModBUS",
+      "catalog_page": "181",
+      "archetype": "current_transducer",
+      "protocols": [
+        "modbus_rtu",
+        "analog"
+      ],
+      "verified": false
+    },
+    {
+      "model": "T201DCH300-MU",
+      "description": "Hall effect current transducer (±300 Aac/dc), TRMS with analog or alarm output, ModBUS and USB interface",
+      "catalog_page": "182",
+      "archetype": "current_transducer",
+      "protocols": [
+        "modbus_rtu"
+      ],
+      "verified": false
+    },
+    {
+      "model": "T201DCH300-OPEN",
+      "description": "Openable current transformer with input up to 300 Aac/dc, output 0-10 V",
+      "catalog_page": "183",
+      "archetype": "current_transducer",
+      "protocols": [
+        "analog"
+      ],
+      "verified": false
+    },
+    {
+      "model": "T201DCH50-LP",
+      "description": "Hall effect current transducer (±150 Aac/dc), TRMS with 4-20 mA loop powered output",
+      "catalog_page": "180",
+      "archetype": "current_transducer",
+      "protocols": [
+        "analog"
+      ],
+      "verified": false
+    },
+    {
+      "model": "T201DCH50-M",
+      "description": "Hall effect current transducer (±50 Aac/dc), TRMS with 0-10V output, ModBUS",
+      "catalog_page": "181",
+      "archetype": "current_transducer",
+      "protocols": [
+        "modbus_rtu",
+        "analog"
+      ],
+      "verified": false
+    },
+    {
+      "model": "T201DCH50-MU",
+      "description": "Hall effect current transducer (±50 Aac/dc), TRMS with analog or alarm output, ModBUS and USB interface",
+      "catalog_page": "182",
+      "archetype": "current_transducer",
+      "protocols": [
+        "modbus_rtu"
+      ],
+      "verified": false
+    },
+    {
+      "model": "T201DCH600-MU",
+      "description": "Hall effect current transducer (±600 Aac/dc), TRMS with analog or alarm output, ModBUS and USB interface",
+      "catalog_page": "182",
+      "archetype": "current_transducer",
+      "protocols": [
+        "modbus_rtu"
+      ],
+      "verified": false
+    },
+    {
+      "model": "T201DCH600-OPEN",
+      "description": "Openable current transformer with input up to 600 Aac/dc, output 0-10 V",
+      "catalog_page": "183",
+      "archetype": "current_transducer",
+      "protocols": [
+        "analog"
+      ],
+      "verified": false
+    },
+    {
+      "model": "TAA-01005-2030",
+      "description": "Openable 100/5A CT, class 0.5 0.5 D20X30mm",
+      "catalog_page": "153",
+      "archetype": "current_transducer",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "TAA-01505-2030",
+      "description": "Openable 150/5A CT, class 0.5 0.5 D20X30mm",
+      "catalog_page": "153",
+      "archetype": "current_transducer",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "TAA-02005-2030",
+      "description": "Openable 200/5A CT, class 0.5 0.5 D20X30mm",
+      "catalog_page": "153",
+      "archetype": "current_transducer",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "TAA-02505-2030",
+      "description": "Openable 250/5A CT, class 0.5 0.5 D20X30mm",
+      "catalog_page": "153",
+      "archetype": "current_transducer",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "TAA-02505-5080",
+      "description": "Openable 250/5A CT, class 0.5 0.5 D50X80mm",
+      "catalog_page": "153",
+      "archetype": "current_transducer",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "TAA-03005-2030",
+      "description": "Openable 300/5A CT, class 0.5 0.5 D20X30mm",
+      "catalog_page": "153",
+      "archetype": "current_transducer",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "TAA-04005-5080",
+      "description": "Openable 400/5A CT, class 0.5 0.5 D50X80mm",
+      "catalog_page": "153",
+      "archetype": "current_transducer",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "TAA-05005-5080",
+      "description": "Openable 500/5A CT, class 0.5 0.5 D50X80mm",
+      "catalog_page": "153",
+      "archetype": "current_transducer",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "TAA-05005-8080",
+      "description": "Openable 500/5A CT, class 0.5 0.5 D80X80mm",
+      "catalog_page": "153",
+      "archetype": "current_transducer",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "TAA-06005-5080",
+      "description": "Openable 600/5A CT, class 0.5 0.5 D50X80mm",
+      "catalog_page": "153",
+      "archetype": "current_transducer",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "TAA-07505-5080",
+      "description": "Openable 750/5A CT, class 0.5 0.5 D50X80mm",
+      "catalog_page": "153",
+      "archetype": "current_transducer",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "TAA-08005-5080",
+      "description": "Openable 800/5A CT, class 0.5 0.5 D50X80mm",
+      "catalog_page": "153",
+      "archetype": "current_transducer",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "TAA-08005-8080",
+      "description": "Openable 800/5A CT, class 0.5 0.5 D80X80mm",
+      "catalog_page": "153",
+      "archetype": "current_transducer",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "TAA-10005-8080",
+      "description": "Openable 1000/5A CT, class 0.5, D80X80mm",
+      "catalog_page": "153",
+      "archetype": "current_transducer",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "TAC-0205-00-0000",
+      "description": "Wound primary 20/5A CT, class 0.5 0.5",
+      "catalog_page": "153",
+      "archetype": "current_transducer",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "TAC-0255-00-0000",
+      "description": "Wound primary 25/5A CT, class 0.5 0.5",
+      "catalog_page": "153",
+      "archetype": "current_transducer",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "TAC-0305-00-0000",
+      "description": "Wound primary 30/5A CT, class 0.5 0.5",
+      "catalog_page": "153",
+      "archetype": "current_transducer",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "B-ALARM",
+      "description": "1DI / 1DO remote alarm unit, basic functions",
+      "catalog_page": "75.79",
+      "archetype": "datalogger_iiot",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "MY-SEAL-0-0-0-B",
+      "description": "Remote datalogger with SEAL programmable logic, blue color",
+      "catalog_page": "85",
+      "archetype": "datalogger_iiot",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "MY-SEAL-0-0-0-G",
+      "description": "Remote datalogger with SEAL programmable logic, gray color",
+      "catalog_page": "85",
+      "archetype": "datalogger_iiot",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "MY-SEAL-0-0-G-B",
+      "description": "Remote datalogger with SEAL programmable logic, GPS module, blue color",
+      "catalog_page": "85",
+      "archetype": "datalogger_iiot",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "MY-SEAL-0-0-G-G",
+      "description": "Remote datalogger with SEAL programmable logic, GPS module, gray color",
+      "catalog_page": "85",
+      "archetype": "datalogger_iiot",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "MY-SEAL-R-0-0-B",
+      "description": "Remote datalogger with SEAL programmable logic, relay board, blue color",
+      "catalog_page": "85",
+      "archetype": "datalogger_iiot",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "MY-SEAL-R-0-0-G",
+      "description": "Remote datalogger with SEAL programmable logic, relay board, gray color",
+      "catalog_page": "85",
+      "archetype": "datalogger_iiot",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "MY-SEAL-R-0-G-B",
+      "description": "Remote datalogger with SEAL programmable logic, relay board, GPS module, blue color",
+      "catalog_page": "85",
+      "archetype": "datalogger_iiot",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "MY-SEAL-R-0-G-G",
+      "description": "Remote datalogger with SEAL programmable logic, relay board, GPS module, gray color",
+      "catalog_page": "85",
+      "archetype": "datalogger_iiot",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "MY3CL-R-0-0-G",
+      "description": "Cloud support alarm unit, 4G/LTE, relay, grey color",
+      "catalog_page": "77.79",
+      "archetype": "datalogger_iiot",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "MY3CL-R-0-G-G",
+      "description": "Cloud support alarm unit, relay, 4G/LTE, GPS, grey color",
+      "catalog_page": "77.79",
+      "archetype": "datalogger_iiot",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "MY3CLOUD-R-0-0-G",
+      "description": "Cloud support alarm unit, relay, grey color",
+      "catalog_page": "77.79",
+      "archetype": "datalogger_iiot",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "MY3CLOUD-R-0-G-G",
+      "description": "Cloud support alarm unit, relay, GPS, grey color",
+      "catalog_page": "77.79",
+      "archetype": "datalogger_iiot",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "MY3W-AIR-R-0-G",
+      "description": "Cloud support alarm unit, relay, Wi-Fi, grey color",
+      "catalog_page": "77.79",
+      "archetype": "datalogger_iiot",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "Z-GPRS3",
+      "description": "Advanced GSM/GPRS datalogger, integrated I/O, vocal alerts",
+      "catalog_page": "85",
+      "archetype": "datalogger_iiot",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "Z-LOGGER3",
+      "description": "Advanced alarm management module, datalogger, webserver",
+      "catalog_page": "85",
+      "archetype": "datalogger_iiot",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "Z-LTE-WW",
+      "description": "4G worldwide datalogger with integrated I/O, remote control functions, and vocal commands",
+      "catalog_page": "85",
+      "archetype": "datalogger_iiot",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "R-16DI-8DO-P",
+      "description": "16 DI / 8 DO relay module, Profinet IO (2 ETH)",
+      "catalog_page": "33",
+      "archetype": "digital_io",
+      "protocols": [
+        "profinet"
+      ],
+      "verified": false
+    },
+    {
+      "model": "R-32DIDO-2",
+      "description": "32 digital input/output module, Modbus TCP-IP / Modbus (2 ETH)",
+      "catalog_page": "29",
+      "archetype": "digital_io",
+      "protocols": [
+        "modbus_tcp",
+        "modbus_rtu"
+      ],
+      "verified": false
+    },
+    {
+      "model": "R-32DIDO-2-P",
+      "description": "32 digital input/output module, Modbus TCP-IP / Profinet IO (2 ETH)",
+      "catalog_page": "33",
+      "archetype": "digital_io",
+      "protocols": [
+        "modbus_tcp",
+        "modbus_rtu",
+        "profinet"
+      ],
+      "verified": false
+    },
+    {
+      "model": "S112M-23-ST",
+      "description": "Amplifier for multiple digital contacts, 24 Vac/dc",
+      "catalog_page": "225",
+      "archetype": "digital_io",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "S311D-11-H",
+      "description": "Digital/frequency input total indicator, 80-265 Vac, 11 digits",
+      "catalog_page": "241",
+      "archetype": "digital_io",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "S311D-11-H-O",
+      "description": "Digital/frequency input total indicator, 80-265 Vac, 11 digits, optional board",
+      "catalog_page": "241",
+      "archetype": "digital_io",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "S320A-1-ST",
+      "description": "Indicator 3 ½ digit V-I input, 2 relays, 96x96 mm, 115/230 Vac",
+      "catalog_page": "244",
+      "archetype": "digital_io",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "S320A-23-ST",
+      "description": "Indicator 3 ½ digit V/I input, 2 relays, 96x96 mm, 24 Vac/dc",
+      "catalog_page": "244",
+      "archetype": "digital_io",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "S320A-23-ST-R",
+      "description": "3 ½ digit V/I input, 2 relays, 96x96 mm, 24 Vac/dc, output retransmission",
+      "catalog_page": "244",
+      "archetype": "digital_io",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "S400CL-1",
+      "description": "21 Vac/30 Vdc SPD, C1/2/3/D1 for mA/V/digital signals, with sectioning",
+      "catalog_page": "235",
+      "archetype": "digital_io",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "S91",
+      "description": "Multi-protection relay for motors, 195 ÷ 255 Vac",
+      "catalog_page": "226",
+      "archetype": "digital_io",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "S91-400",
+      "description": "Multi-protection relay for motors, 400 Vac ±10%",
+      "catalog_page": "226",
+      "archetype": "digital_io",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "Z-8R-10A",
+      "description": "8-relay interface board, 24 Vdc, rated 250 Vac - 10 A",
+      "catalog_page": "68",
+      "archetype": "digital_io",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "Z112A",
+      "description": "Amplifier for digital contacts, 1 channel",
+      "catalog_page": "208",
+      "archetype": "digital_io",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "Z112D",
+      "description": "Amplifier for digital contacts, 2 channels",
+      "catalog_page": "208",
+      "archetype": "digital_io",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "ZC-16DI-8DO",
+      "description": "16 DI - 8 DO module CANopen / ModBUS",
+      "catalog_page": "31",
+      "archetype": "digital_io",
+      "protocols": [
+        "modbus_rtu"
+      ],
+      "verified": false
+    },
+    {
+      "model": "ZC-24DI",
+      "description": "24 digital input module CANopen / ModBUS",
+      "catalog_page": "31",
+      "archetype": "digital_io",
+      "protocols": [
+        "modbus_rtu"
+      ],
+      "verified": false
+    },
+    {
+      "model": "ZC-24DO",
+      "description": "24 digital output module CANopen / ModBUS",
+      "catalog_page": "31",
+      "archetype": "digital_io",
+      "protocols": [
+        "modbus_rtu"
+      ],
+      "verified": false
+    },
+    {
+      "model": "ZC-3AO",
+      "description": "Module 3 analog outputs (mA, V) CANopen",
+      "catalog_page": "32",
+      "archetype": "digital_io",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "ZC-8AI",
+      "description": "8 analog input module (mA, V) CANopen",
+      "catalog_page": "32",
+      "archetype": "digital_io",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "ZC-SG",
+      "description": "1 strain gauge input module CANopen",
+      "catalog_page": "32",
+      "archetype": "digital_io",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "R203-2-H",
+      "description": "Three-phase network analyzer, 2xETH, 90-264 Vac, ModBUS RTU/TCP-IP",
+      "catalog_page": "138",
+      "archetype": "energy_meter",
+      "protocols": [
+        "modbus_rtu"
+      ],
+      "verified": false
+    },
+    {
+      "model": "R203-2-H-E",
+      "description": "Three-phase Network Analyzer, 2xETH, 90-264 OPC UA",
+      "catalog_page": "138",
+      "archetype": "energy_meter",
+      "protocols": [
+        "opcua"
+      ],
+      "verified": false
+    },
+    {
+      "model": "R203-2-H-P",
+      "description": "Three-phase network analyzer, 2xETH, 90-264 Vac, Profinet IO",
+      "catalog_page": "138",
+      "archetype": "energy_meter",
+      "protocols": [
+        "profinet"
+      ],
+      "verified": false
+    },
+    {
+      "model": "R203-2-H-U",
+      "description": "Three-phase network analyzer, 2xETH, 90-264 Vac, OPC UA",
+      "catalog_page": "138",
+      "archetype": "energy_meter",
+      "protocols": [
+        "opcua"
+      ],
+      "verified": false
+    },
+    {
+      "model": "R203-2-L",
+      "description": "Three-phase network analyzer, 2xETH, 24 Vdc, ModBUS RTU/TCP-IP",
+      "catalog_page": "138",
+      "archetype": "energy_meter",
+      "protocols": [
+        "modbus_rtu"
+      ],
+      "verified": false
+    },
+    {
+      "model": "R203-2-L-E",
+      "description": "Three-phase network analyzer, 2xETH, 24 Vdc, Ethernet/IP",
+      "catalog_page": "138",
+      "archetype": "energy_meter",
+      "protocols": [
+        "ethernet_ip"
+      ],
+      "verified": false
+    },
+    {
+      "model": "R203-2-L-P",
+      "description": "Three-phase network analyzer, 2xETH, 24 Vdc, Profinet IO",
+      "catalog_page": "138",
+      "archetype": "energy_meter",
+      "protocols": [
+        "profinet"
+      ],
+      "verified": false
+    },
+    {
+      "model": "R203-2-L-U",
+      "description": "Three-phase network analyzer, 2xETH, 24 Vdc, OPC UA",
+      "catalog_page": "138",
+      "archetype": "energy_meter",
+      "protocols": [
+        "opcua"
+      ],
+      "verified": false
+    },
+    {
+      "model": "S311A-11-H",
+      "description": "Totalizer 11 digits, universal input 80-265 Vac",
+      "catalog_page": "240",
+      "archetype": "energy_meter",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "S311A-11-H-O",
+      "description": "Totalizer 11 digits, universal input 80-265 Vac, optional board",
+      "catalog_page": "240",
+      "archetype": "energy_meter",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "S311A-11-L",
+      "description": "Totalizer 11-digit universal input 10-40 Vdc / 19-28 Vac",
+      "catalog_page": "240",
+      "archetype": "energy_meter",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "S311A-11-L-O",
+      "description": "Totalizer 11-digit universal input 10-40 Vdc / 19-28 Vac, optional board",
+      "catalog_page": "240",
+      "archetype": "energy_meter",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "S311A-4-H",
+      "description": "Totalizer 4 digits, universal input 80-265 Vac",
+      "catalog_page": "240",
+      "archetype": "energy_meter",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "S311A-4-H-O",
+      "description": "Totalizer 4 digits, universal input 80-265 Vac, optional board",
+      "catalog_page": "240",
+      "archetype": "energy_meter",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "S311A-4-L",
+      "description": "Totalizer 4-digit universal input 10-40 Vdc / 19-28 Vac",
+      "catalog_page": "240",
+      "archetype": "energy_meter",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "S311A-4-L-O",
+      "description": "Totalizer 4-digit universal input 10-40 Vdc / 19-28 Vac, optional board",
+      "catalog_page": "240",
+      "archetype": "energy_meter",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "S311A-6-H",
+      "description": "Totalizer 6 digits, universal input 80-265 Vac",
+      "catalog_page": "240",
+      "archetype": "energy_meter",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "S311A-6-H-O",
+      "description": "Totalizer 6 digits, universal input 80-265 Vac, optional board",
+      "catalog_page": "240",
+      "archetype": "energy_meter",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "S311A-6-L",
+      "description": "Totalizer 6-digit universal input 10-40 Vdc / 19-28 Vac",
+      "catalog_page": "240",
+      "archetype": "energy_meter",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "S311A-6-L-O",
+      "description": "Totalizer 6-digit universal input 10-40 Vdc / 19-28 Vac, optional board",
+      "catalog_page": "240",
+      "archetype": "energy_meter",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "S311A-8-H",
+      "description": "Totalizer 8-digit universal input  80-265 Vac",
+      "catalog_page": "240",
+      "archetype": "energy_meter",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "S311A-8-H-O",
+      "description": "Totalizer 8-digit universal input  80-265 Vac, optional board",
+      "catalog_page": "240",
+      "archetype": "energy_meter",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "S311A-8-L",
+      "description": "Totalizer 8-digit universal input 10-40 Vdc / 19-28 Vac",
+      "catalog_page": "240",
+      "archetype": "energy_meter",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "S311A-8-L-O",
+      "description": "Totalizer 8-digit universal input 10-40 Vdc / 19-28 Vac, optional board",
+      "catalog_page": "240",
+      "archetype": "energy_meter",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "S311D-11-L",
+      "description": "Totalizer Digital/frequency input, 10-40 Vdc / 19-28 Vac, 11 digits",
+      "catalog_page": "241",
+      "archetype": "energy_meter",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "S311D-4-H",
+      "description": "Totalizer Digital/frequency input, 80-265 Vac, 4-digit display",
+      "catalog_page": "241",
+      "archetype": "energy_meter",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "S311D-4-H-O",
+      "description": "Totalizer Digital/frequency input, 80-265 Vac, 4-digit display, optional board",
+      "catalog_page": "241",
+      "archetype": "energy_meter",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "S311D-4-L",
+      "description": "Totalizer Digital/frequency input, 10-40 Vdc / 19-28 Vac, 4 digits",
+      "catalog_page": "241",
+      "archetype": "energy_meter",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "S311D-4-L-O",
+      "description": "Totalizer Digital input 10-40 Vdc / 19-28 Vac, 4 digits, optional board",
+      "catalog_page": "241",
+      "archetype": "energy_meter",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "S311D-6-H",
+      "description": "Totalizer Digital/frequency input, 80-265 Vac, 6-digit display",
+      "catalog_page": "241",
+      "archetype": "energy_meter",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "S311D-6-H-O",
+      "description": "Totalizer Digital/frequency input, 80-265 Vac, 6 digits, optional board",
+      "catalog_page": "241",
+      "archetype": "energy_meter",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "S311D-6-L",
+      "description": "Totalizer Digital/frequency input, 10-40 Vdc / 19-28 Vac, 6 digits",
+      "catalog_page": "241",
+      "archetype": "energy_meter",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "S311D-8-H",
+      "description": "Totalizer Digital/frequency input, 80-265 Vac, 8 digits",
+      "catalog_page": "241",
+      "archetype": "energy_meter",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "S311D-8-H-O",
+      "description": "Totalizer Digital/frequency input, 80-265 Vac, 8 digits, optional board",
+      "catalog_page": "241",
+      "archetype": "energy_meter",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "S311D-8-L",
+      "description": "Totalizer Digital/frequency input, 10-40 Vdc / 19-28 Vac, 8 digits",
+      "catalog_page": "241",
+      "archetype": "energy_meter",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "S500-ETH",
+      "description": "Optical Communication Interface - LAN Modbus TCP-IP, web server",
+      "catalog_page": "163",
+      "archetype": "energy_meter",
+      "protocols": [
+        "modbus_tcp",
+        "modbus_rtu"
+      ],
+      "verified": false
+    },
+    {
+      "model": "S500-MBU",
+      "description": "Optical Communication Interface - M-Bus",
+      "catalog_page": "163",
+      "archetype": "energy_meter",
+      "protocols": [
+        "mbus"
+      ],
+      "verified": false
+    },
+    {
+      "model": "S500-MOD",
+      "description": "Optical communication interface - RS485 Modbus RTU",
+      "catalog_page": "163",
+      "archetype": "energy_meter",
+      "protocols": [
+        "modbus_rtu"
+      ],
+      "verified": false
+    },
+    {
+      "model": "S501-40-0",
+      "description": "40A single-phase energy meter, 2 wires, 1 DIN",
+      "catalog_page": "163",
+      "archetype": "energy_meter",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "S501-40-0-MID",
+      "description": "40A single-phase energy meter, 2 wires, 1 DIN, MID",
+      "catalog_page": "163",
+      "archetype": "energy_meter",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "S501-40-MBU",
+      "description": "40A single-phase energy meter, 2 wires, 1 DIN, M-Bus, MID",
+      "catalog_page": "163",
+      "archetype": "energy_meter",
+      "protocols": [
+        "mbus"
+      ],
+      "verified": false
+    },
+    {
+      "model": "S501-40-MBU-MID",
+      "description": "40A single-phase energy meter, 2 wires, 1 DIN, M-Bus, MID",
+      "catalog_page": "163",
+      "archetype": "energy_meter",
+      "protocols": [
+        "mbus"
+      ],
+      "verified": false
+    },
+    {
+      "model": "S501-40-MOD-MID",
+      "description": "40A single-phase energy meter, 2 wires, 1 DIN, RS485 Modbus, MID",
+      "catalog_page": "163",
+      "archetype": "energy_meter",
+      "protocols": [
+        "modbus_rtu"
+      ],
+      "verified": false
+    },
+    {
+      "model": "S502-80-ETH",
+      "description": "80A single-phase energy meter, 2 wires, 2 DIN, Ethernet",
+      "catalog_page": "163",
+      "archetype": "energy_meter",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "S502-80-MBU",
+      "description": "80A single-phase energy meter, 2 wires, 2 DIN, M-Bus",
+      "catalog_page": "163",
+      "archetype": "energy_meter",
+      "protocols": [
+        "mbus"
+      ],
+      "verified": false
+    },
+    {
+      "model": "S502-80-MID",
+      "description": "80A single-phase energy meter, 2 wires, 2 DIN, certified MID",
+      "catalog_page": "163",
+      "archetype": "energy_meter",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "S502-80-MOD",
+      "description": "80A single-phase energy meter, 2 wires, 2 DIN, RS485 Modbus",
+      "catalog_page": "163",
+      "archetype": "energy_meter",
+      "protocols": [
+        "modbus_rtu"
+      ],
+      "verified": false
+    },
+    {
+      "model": "S504C-6-ETH-MID",
+      "description": "80A single-phase energy meter, 2 wires, 2 DIN, M-BUS",
+      "catalog_page": "163",
+      "archetype": "energy_meter",
+      "protocols": [
+        "mbus"
+      ],
+      "verified": false
+    },
+    {
+      "model": "S504C-6-MBU-MID",
+      "description": "1/5A 3-phase 4-wire energy meter, 4 DIN-Ethernet, MID",
+      "catalog_page": "163",
+      "archetype": "energy_meter",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "S504C-6-MOD-MID",
+      "description": "1/5A 3-phase 3/4-wire energy meter, 4 DIN-MBus, MID",
+      "catalog_page": "163",
+      "archetype": "energy_meter",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "S504C-80-ETH-MID",
+      "description": "1/5A 3-phase 4-wire energy meter, 4 DIN-RS485, MID",
+      "catalog_page": "163",
+      "archetype": "energy_meter",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "S504C-80-MBU-MID",
+      "description": "80A 3-phase 4-wire energy meter, 4 DIN-Ethernet, MID",
+      "catalog_page": "163",
+      "archetype": "energy_meter",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "S504C-80-MOD-MID",
+      "description": "80A 3-phase 4-wire energy meter, 4 DIN-MBus, MID",
+      "catalog_page": "163",
+      "archetype": "energy_meter",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "S534-6-MID",
+      "description": "80A 3-phase 4-wire energy meter, 4 DIN-RS485, MID",
+      "catalog_page": "163",
+      "archetype": "energy_meter",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "S534-80-MID",
+      "description": "80A 3-phase 3/4-wire energy meter, 4 DIN, MID certified",
+      "catalog_page": "163",
+      "archetype": "energy_meter",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "S6001-RTU-E-4GWW",
+      "description": "All-in-one RTU with integrated I/O, 4G WW LTE modem, Straton, Energy protocols",
+      "catalog_page": "193",
+      "archetype": "energy_meter",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "S604B-6-ETH",
+      "description": "Basic Analyzer, CT input 1/5A, with Ethernet",
+      "catalog_page": "149",
+      "archetype": "energy_meter",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "S604B-6-MOD",
+      "description": "Basic Basic Analyzer, CT input 1/5A, with RS485",
+      "catalog_page": "149",
+      "archetype": "energy_meter",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "S604B-80-MOD",
+      "description": "Basic Basic Analyzer, direct 80A input, with RS485",
+      "catalog_page": "149",
+      "archetype": "energy_meter",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "S604E-6-ETH",
+      "description": "Energy Plus Analyzer for CT 1/5A - Ethernet, 8MB log. Arm.",
+      "catalog_page": "149",
+      "archetype": "energy_meter",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "S604E-6-MOD",
+      "description": "Energy Plus Analyzer for CT 1/5A - RS485 Modbus, 8MB log. Arm.",
+      "catalog_page": "149",
+      "archetype": "energy_meter",
+      "protocols": [
+        "modbus_rtu"
+      ],
+      "verified": false
+    },
+    {
+      "model": "S604E-80-ETH",
+      "description": "Energy Plus Analyzer 80A - Ethernet, 8MB log. Arm.",
+      "catalog_page": "149",
+      "archetype": "energy_meter",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "S604E-80-MOD",
+      "description": "Energy PLUS Network Analyzer 80A-RS485 Modbus, 8MB Log Harmonics",
+      "catalog_page": "149",
+      "archetype": "energy_meter",
+      "protocols": [
+        "modbus_rtu"
+      ],
+      "verified": false
+    },
+    {
+      "model": "S711E6ETH",
+      "description": "Energy Plus Analyzer CT 1/5A ETHERNET 8MB DI/DO LCD",
+      "catalog_page": "150",
+      "archetype": "energy_meter",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "S711E6MOD",
+      "description": "Energy Plus Analyzer CT 1/5A RS485 8MB DI/DO LCD",
+      "catalog_page": "150",
+      "archetype": "energy_meter",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "S711E6MODAO",
+      "description": "Energy Plus Analyzer CT 1/5A RS485 8MB DI/DO 1 AO LCD",
+      "catalog_page": "150",
+      "archetype": "energy_meter",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "S711EROGETH30",
+      "description": "Energy Plus Analyzer ETH. 8MB+3ROG L30Ø10CM DI/DO LCD",
+      "catalog_page": "150",
+      "archetype": "energy_meter",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "S711EROGETH45",
+      "description": "Energy Plus Analyzer ETH. 8MB+3ROG L45Ø14CM DI/DO LCD",
+      "catalog_page": "150",
+      "archetype": "energy_meter",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "S711EROGETH70",
+      "description": "Energy Plus Analyzer ETH. 8MB+3ROG L70Ø22CM DI/DO LCD",
+      "catalog_page": "150",
+      "archetype": "energy_meter",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "T203PM100-MU",
+      "description": "Single-phase AC/DC TRMS network analyzer, 100 Vac/dc, ModBUS, 1AO, 1DO",
+      "catalog_page": "145",
+      "archetype": "energy_meter",
+      "protocols": [
+        "modbus_rtu"
+      ],
+      "verified": false
+    },
+    {
+      "model": "T203PM300-MU",
+      "description": "Single-phase AC/DC TRMS network analyzer, 300 Vac/dc, ModBUS, 1AO, 1DO",
+      "catalog_page": "145",
+      "archetype": "energy_meter",
+      "protocols": [
+        "modbus_rtu"
+      ],
+      "verified": false
+    },
+    {
+      "model": "T203PM600-MU",
+      "description": "Single-phase AC/DC TRMS network analyzer, 600 Vac/dc, ModBUS, 1AO, 1DO",
+      "catalog_page": "145",
+      "archetype": "energy_meter",
+      "protocols": [
+        "modbus_rtu"
+      ],
+      "verified": false
+    },
+    {
+      "model": "Z203-2",
+      "description": "Single-phase network analyzer 500 Vac / 5A Micro USB",
+      "catalog_page": "207",
+      "archetype": "energy_meter",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "R-GWR",
+      "description": "ModBUS gateway for wireless sensors",
+      "catalog_page": "130",
+      "archetype": "gateway",
+      "protocols": [
+        "modbus_rtu"
+      ],
+      "verified": false
+    },
+    {
+      "model": "R-KEY-LT",
+      "description": "ModBUS RTU/ASCII ↔ TCP-IP gateway, 1 serial port, 1 Ethernet port",
+      "catalog_page": "96",
+      "archetype": "gateway",
+      "protocols": [
+        "modbus_rtu"
+      ],
+      "verified": false
+    },
+    {
+      "model": "R-KEY-LT-E",
+      "description": "ModBUS → Ethernet/IP (1 serial port, 1 Ethernet port)",
+      "catalog_page": "99",
+      "archetype": "gateway",
+      "protocols": [
+        "modbus_rtu",
+        "ethernet_ip"
+      ],
+      "verified": false
+    },
+    {
+      "model": "R-KEY-LT-I",
+      "description": "ModBUS ↔ IEC 61850 Gateway (1 serial port, 1 Ethernet port)",
+      "catalog_page": "101",
+      "archetype": "gateway",
+      "protocols": [
+        "modbus_rtu",
+        "iec61850"
+      ],
+      "verified": false
+    },
+    {
+      "model": "R-KEY-LT-P",
+      "description": "ModBUS ↔ Profinet IO gateway (1 serial port, 1 Ethernet port)",
+      "catalog_page": "98",
+      "archetype": "gateway",
+      "protocols": [
+        "modbus_rtu",
+        "profinet"
+      ],
+      "verified": false
+    },
+    {
+      "model": "R-KEY-LT-U",
+      "description": "ModBUS ↔ OPC UA Gateway (1 serial port, 1 Ethernet port)",
+      "catalog_page": "100",
+      "archetype": "gateway",
+      "protocols": [
+        "modbus_rtu",
+        "opcua"
+      ],
+      "verified": false
+    },
+    {
+      "model": "R-KEY-MBUS",
+      "description": "ModBUS ↔ M-BUS gateway (1 M-BUS port, 1 serial port, 1 Ethernet port)",
+      "catalog_page": "97",
+      "archetype": "gateway",
+      "protocols": [
+        "modbus_rtu",
+        "mbus"
+      ],
+      "verified": false
+    },
+    {
+      "model": "R-PASS-0-4-0",
+      "description": "IIoT Edge Gateway with 4 Ethernet ports",
+      "catalog_page": "106",
+      "archetype": "gateway",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "R-PASS-W-4-0",
+      "description": "IIoT Edge Gateway with Wi-Fi and 4 Ethernet ports.",
+      "catalog_page": "106",
+      "archetype": "gateway",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "Z-KEY-0",
+      "description": "ModBUS gateway, 2 serial ports, 1 Ethernet port",
+      "catalog_page": "96",
+      "archetype": "gateway",
+      "protocols": [
+        "modbus_rtu"
+      ],
+      "verified": false
+    },
+    {
+      "model": "Z-KEY-2ETH",
+      "description": "ModBUS gateway, 2 serial ports, 2 Ethernet ports",
+      "catalog_page": "96",
+      "archetype": "gateway",
+      "protocols": [
+        "modbus_rtu"
+      ],
+      "verified": false
+    },
+    {
+      "model": "Z-KEY-2ETH-E",
+      "description": "ModBUS → Ethernet/IP (2 serial ports, 2 Ethernet ports)",
+      "catalog_page": "99",
+      "archetype": "gateway",
+      "protocols": [
+        "modbus_rtu",
+        "ethernet_ip"
+      ],
+      "verified": false
+    },
+    {
+      "model": "Z-KEY-2ETH-I",
+      "description": "ModBUS ↔ IEC 61850 Gateway (2 serial ports, 2 Ethernet ports)",
+      "catalog_page": "101",
+      "archetype": "gateway",
+      "protocols": [
+        "modbus_rtu",
+        "iec61850"
+      ],
+      "verified": false
+    },
+    {
+      "model": "Z-KEY-2ETH-P",
+      "description": "ModBUS ↔ Profinet IO gateway (2 serial ports, 2 Ethernet ports)",
+      "catalog_page": "98",
+      "archetype": "gateway",
+      "protocols": [
+        "modbus_rtu",
+        "profinet"
+      ],
+      "verified": false
+    },
+    {
+      "model": "Z-KEY-2ETH-U",
+      "description": "ModBUS ↔ OPC UA Gateway (2 serial ports, 2 Ethernet ports)",
+      "catalog_page": "100",
+      "archetype": "gateway",
+      "protocols": [
+        "modbus_rtu",
+        "opcua"
+      ],
+      "verified": false
+    },
+    {
+      "model": "Z-KEY-E",
+      "description": "ModBUS → Ethernet/IP (2 serial ports, 1 Ethernet port)",
+      "catalog_page": "99",
+      "archetype": "gateway",
+      "protocols": [
+        "modbus_rtu",
+        "ethernet_ip"
+      ],
+      "verified": false
+    },
+    {
+      "model": "Z-KEY-I",
+      "description": "ModBUS ↔ IEC 61850 Gateway (2 serial ports, 1 Ethernet port)",
+      "catalog_page": "101",
+      "archetype": "gateway",
+      "protocols": [
+        "modbus_rtu",
+        "iec61850"
+      ],
+      "verified": false
+    },
+    {
+      "model": "Z-KEY-MBUS",
+      "description": "ModBUS ↔ M-BUS gateway (1 M-BUS port, 2 serial ports, 2 Ethernet ports)",
+      "catalog_page": "97",
+      "archetype": "gateway",
+      "protocols": [
+        "modbus_rtu",
+        "mbus"
+      ],
+      "verified": false
+    },
+    {
+      "model": "Z-KEY-P",
+      "description": "ModBUS ↔ Profinet IO gateway (2 serial ports, 1 Ethernet port)",
+      "catalog_page": "98",
+      "archetype": "gateway",
+      "protocols": [
+        "modbus_rtu",
+        "profinet"
+      ],
+      "verified": false
+    },
+    {
+      "model": "Z-KEY-U",
+      "description": "ModBUS ↔ OPC UA Gateway (2 serial ports, 1 Ethernet port)",
+      "catalog_page": "100",
+      "archetype": "gateway",
+      "protocols": [
+        "modbus_rtu",
+        "opcua"
+      ],
+      "verified": false
+    },
+    {
+      "model": "Z-LINK2-LO",
+      "description": "Wireless LoRa gateway / repeater",
+      "catalog_page": "127",
+      "archetype": "gateway",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "MSC-D",
+      "description": "Multifunction calibrator with LCD display",
+      "catalog_page": "256",
+      "archetype": "panel_instrument",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "S301-1-R",
+      "description": "Indicator 4-digit µP universal input with retransmitted output 115 / 230 Vac",
+      "catalog_page": "244",
+      "archetype": "panel_instrument",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "S301-1-R-AOC-S",
+      "description": "Indicator 4-digit output retransmission 115/230 Vac, 4 alarms, RS232/RS485",
+      "catalog_page": "244",
+      "archetype": "panel_instrument",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "S301-1-R-AR-S",
+      "description": "Indicator 4-digit output retransmission 115/230 Vac, 3 alarms RS232/RS485",
+      "catalog_page": "244",
+      "archetype": "panel_instrument",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "S301-23-R",
+      "description": "Indicator 4-digit output retransmission 24 Vac/dc",
+      "catalog_page": "244",
+      "archetype": "panel_instrument",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "S301-23-R-AOC-S",
+      "description": "Indicator 4-digit output retransmission 24 Vac/dc, 4 alarms RS232/RS485",
+      "catalog_page": "244",
+      "archetype": "panel_instrument",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "S301B-1-R",
+      "description": "Indicator 4 digits, bargraph, retransmitted output, powered 115 / 230 Vac",
+      "catalog_page": "244",
+      "archetype": "panel_instrument",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "S301B-23-R",
+      "description": "Indicator 4 digits bargraph retransmitted output, powered 24 Vac/dc",
+      "catalog_page": "244",
+      "archetype": "panel_instrument",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "S311-T",
+      "description": "Calibration service for S311 family indicators",
+      "catalog_page": "242",
+      "archetype": "panel_instrument",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "S311G-4-H-O",
+      "description": "Indicator Universal AI generator 4 digits, 80-265 Vac, optional board",
+      "catalog_page": "240",
+      "archetype": "panel_instrument",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "S311G-4-L",
+      "description": "Indicator Universal AI generator, 4 digits, 10-40 Vdc / 19-28 Vac",
+      "catalog_page": "240",
+      "archetype": "panel_instrument",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "S311OPZ",
+      "description": "Optional board for S311 family indicators",
+      "catalog_page": "242",
+      "archetype": "panel_instrument",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "S315",
+      "description": "Loop-powered indicator, 4-20mA input",
+      "catalog_page": "241",
+      "archetype": "panel_instrument",
+      "protocols": [
+        "analog"
+      ],
+      "verified": false
+    },
+    {
+      "model": "S315-IP66",
+      "description": "Loop-powered indicator, 4-20mA input",
+      "catalog_page": "241",
+      "archetype": "panel_instrument",
+      "protocols": [
+        "analog"
+      ],
+      "verified": false
+    },
+    {
+      "model": "S315-IP66D",
+      "description": "Two loop-powered indicators, 4-20mA input",
+      "catalog_page": "241",
+      "archetype": "panel_instrument",
+      "protocols": [
+        "analog"
+      ],
+      "verified": false
+    },
+    {
+      "model": "S401-L",
+      "description": "Indicator with OLED display and ModBUS interface",
+      "catalog_page": "50",
+      "archetype": "panel_instrument",
+      "protocols": [
+        "modbus_rtu"
+      ],
+      "verified": false
+    },
+    {
+      "model": "S711B6MOD",
+      "description": "Basic Analyzer CT 1/5A RS485 1MB 1 DI/1 DO LCD",
+      "catalog_page": "150",
+      "archetype": "panel_instrument",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "VISUAL11E",
+      "description": "HMI 9.7\" XGA TFT Display, 2xETH, 4GB Flash, UL",
+      "catalog_page": "51",
+      "archetype": "panel_instrument",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "VISUAL12E",
+      "description": "HMI 15\" WVA Display, 2xETH, 4GB Flash, UL",
+      "catalog_page": "51",
+      "archetype": "panel_instrument",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "VISUAL1E",
+      "description": "HMI 4.3\" TFT Display, 1xETH, 256MB Flash",
+      "catalog_page": "51",
+      "archetype": "panel_instrument",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "VISUAL2E",
+      "description": "HMI 7\" TFT Display, 1xETH, 256MB Flash",
+      "catalog_page": "51",
+      "archetype": "panel_instrument",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "VISUAL3",
+      "description": "HMI 4.3\" TFT Display, 1xETH, 128MB Flash, UL",
+      "catalog_page": "51",
+      "archetype": "panel_instrument",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "VISUAL3-FLOW",
+      "description": "HMI 4.3\" TFT Display, 1xETH, 256MB Flash, UL (ver. Z-FLOWCOMPUTER)",
+      "catalog_page": "51",
+      "archetype": "panel_instrument",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "VISUAL4",
+      "description": "HMI 7\" TFT Display, 1xETH, 128MB Flash, UL, Atex Zone 2, -20..+60°C",
+      "catalog_page": "51",
+      "archetype": "panel_instrument",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "VISUAL4ET",
+      "description": "HMI 7\" WVA Display, 2xETH, 4GB Flash, UL, -20..+55°C",
+      "catalog_page": "51",
+      "archetype": "panel_instrument",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "VISUAL5-PC",
+      "description": "HMI 7” TFT Display, 1xETH, 4GB Flash (ver. S6001-PC)",
+      "catalog_page": "51",
+      "archetype": "panel_instrument",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "VISUAL5-WB",
+      "description": "HMI 7” TFT Display, 1xETH, 4GB Flash",
+      "catalog_page": "51",
+      "archetype": "panel_instrument",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "VISUAL6E",
+      "description": "HMI 7” TFT Display, 2xETH, 4GB Flash, UL",
+      "catalog_page": "51",
+      "archetype": "panel_instrument",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "VISUAL7N",
+      "description": "HMI 10.1\" WVA Display, 1xETH, 256MB Flash",
+      "catalog_page": "51",
+      "archetype": "panel_instrument",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "VISUAL8E",
+      "description": "HMI 10.1\" TFT Display, 2xETH, 4GB Flash, UL",
+      "catalog_page": "51",
+      "archetype": "panel_instrument",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "VISUAL9E",
+      "description": "HMI 10.1\" TFT Display, 2xETH, 128MB Flash",
+      "catalog_page": "51",
+      "archetype": "panel_instrument",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "RM169-1",
+      "description": "169MHz radiomodem, 1DI, 1DO, RS485 with BNC F, RED",
+      "catalog_page": "127",
+      "archetype": "radiomodem",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "RTURADIO-169",
+      "description": "169MHZ Radio RTU, 4DI, 2DO, 1 counter, 2AO, 2AI, RS485",
+      "catalog_page": "127",
+      "archetype": "radiomodem",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "RTURADIO-169DV12",
+      "description": "169MHZ Radio RTU, 4DI, 2DO, 1 counter, 2AO, 2AI, RS485",
+      "catalog_page": "127",
+      "archetype": "radiomodem",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "RTURADIO-169DV14",
+      "description": "169MHZ Radio RTU, 4DI, 2DO, 1 counter, 2AO, 2AI, RS485",
+      "catalog_page": "127",
+      "archetype": "radiomodem",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "RTURADIO-169YAGI",
+      "description": "169MHZ Radio RTU, 4DI, 2DO, 1 counter, 2AO, 2AI, RS485",
+      "catalog_page": "127",
+      "archetype": "radiomodem",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "FH190-24",
+      "description": "24-column impact printer for batch controllers S20N1/S21N1, powered 9-40 Vdc",
+      "catalog_page": "248",
+      "archetype": "rtu_cpu",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "R-16DI-8DO",
+      "description": "16 DI / 8 DO relay module, Modbus TCP-IP / Modbus RTU (2 ETH)",
+      "catalog_page": "29",
+      "archetype": "rtu_cpu",
+      "protocols": [
+        "modbus_tcp",
+        "modbus_rtu"
+      ],
+      "verified": false
+    },
+    {
+      "model": "RTU-LP-ST",
+      "description": "Low-power RTU, FTP version, 4DI, 2AI, 2DO",
+      "catalog_page": "90",
+      "archetype": "rtu_cpu",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "RTU-LP-ST1",
+      "description": "Low-power RTU, FTP version, 4DI, 2AI, 2DO, standard batteries",
+      "catalog_page": "90",
+      "archetype": "rtu_cpu",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "S20N1-1-ST",
+      "description": "Basic batch controller, powered 115 / 230 Vac",
+      "catalog_page": "248",
+      "archetype": "rtu_cpu",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "S20N1-23-ST",
+      "description": "Basic batch controller, powered 24 Vac/dc",
+      "catalog_page": "248",
+      "archetype": "rtu_cpu",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "S20N1EX-1-ST",
+      "description": "Basic batch controller in Eexd enclosure, powered 115 / 230 Vac",
+      "catalog_page": "248",
+      "archetype": "rtu_cpu",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "S20N1EX-23-ST",
+      "description": "Basic batch controller in Eexd enclosure, powered 24 Vac/dc",
+      "catalog_page": "248",
+      "archetype": "rtu_cpu",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "S20N1IP65-1-ST",
+      "description": "Basic batch controller in IP65 enclosure, powered 115 / 230 Vac",
+      "catalog_page": "248",
+      "archetype": "rtu_cpu",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "S20N1IP65-23-ST",
+      "description": "Basic batch controller in IP65 enclosure, powered 24 Vac/dc",
+      "catalog_page": "248",
+      "archetype": "rtu_cpu",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "S21N1-1-ST",
+      "description": "Advanced batch controller, 115/230 Vac",
+      "catalog_page": "248",
+      "archetype": "rtu_cpu",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "S21N1-23-ST",
+      "description": "Advanced batch controller, 24 Vac/dc",
+      "catalog_page": "248",
+      "archetype": "rtu_cpu",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "S21N1EX-1-ST",
+      "description": "Advanced batch controller Eexd, 115/230 Vac",
+      "catalog_page": "248",
+      "archetype": "rtu_cpu",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "S21N1EX-23-ST",
+      "description": "Advanced batch controller Eexd, 24 Vac/dc",
+      "catalog_page": "248",
+      "archetype": "rtu_cpu",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "S21N1IP65-1-ST",
+      "description": "Advanced batch controller IP65, 115/230 Vac",
+      "catalog_page": "248",
+      "archetype": "rtu_cpu",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "S21N1IP65-23-ST",
+      "description": "Advanced batch controller IP65, 24 Vac/dc",
+      "catalog_page": "248",
+      "archetype": "rtu_cpu",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "S6001-PC-4GWW",
+      "description": "Pump controller with integrated I/O, 4G WW LTE, Straton programming system and 7\" HMI",
+      "catalog_page": "47",
+      "archetype": "rtu_cpu",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "STRATON-IDEUN",
+      "description": "Straton IDE unlimited tag - IEC 61131 development environment",
+      "catalog_page": "43",
+      "archetype": "rtu_cpu",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "STRATON-WB",
+      "description": "Straton workbench IEC 61131 free editor",
+      "catalog_page": "43",
+      "archetype": "rtu_cpu",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "Z-10-D-IN",
+      "description": "Module with 10 digital inputs / RS485 - ModBUS RTU",
+      "catalog_page": "22",
+      "archetype": "rtu_cpu",
+      "protocols": [
+        "modbus_rtu"
+      ],
+      "verified": false
+    },
+    {
+      "model": "Z-10-D-OUT",
+      "description": "Module with 10 digital outputs / RS485 - ModBUS RTU",
+      "catalog_page": "22",
+      "archetype": "rtu_cpu",
+      "protocols": [
+        "modbus_rtu"
+      ],
+      "verified": false
+    },
+    {
+      "model": "Z-3AO",
+      "description": "Module with 3 analog outputs / RS485 - ModBUS RTU",
+      "catalog_page": "23",
+      "archetype": "rtu_cpu",
+      "protocols": [
+        "modbus_rtu"
+      ],
+      "verified": false
+    },
+    {
+      "model": "Z-4AI",
+      "description": "Analog input module with 4 V-I inputs / RS485 - ModBUS RTU",
+      "catalog_page": "23",
+      "archetype": "rtu_cpu",
+      "protocols": [
+        "modbus_rtu"
+      ],
+      "verified": false
+    },
+    {
+      "model": "Z-4DI-2AI-2DO",
+      "description": "Mixed module 4DI, 2AI, 2DO, RS485 - ModBUS RTU",
+      "catalog_page": "25",
+      "archetype": "rtu_cpu",
+      "protocols": [
+        "modbus_rtu"
+      ],
+      "verified": false
+    },
+    {
+      "model": "Z-4TC",
+      "description": "Analog input module 4 TC / RS485 - ModBUS RTU",
+      "catalog_page": "25",
+      "archetype": "rtu_cpu",
+      "protocols": [
+        "modbus_rtu"
+      ],
+      "verified": false
+    },
+    {
+      "model": "Z-5DI-2DO",
+      "description": "Module with 5 DI, 2 DO, RS485 - ModBUS RTU",
+      "catalog_page": "24",
+      "archetype": "rtu_cpu",
+      "protocols": [
+        "modbus_rtu"
+      ],
+      "verified": false
+    },
+    {
+      "model": "Z-8AI",
+      "description": "Module with 8 analog inputs / RS485 - ModBUS RTU",
+      "catalog_page": "23",
+      "archetype": "rtu_cpu",
+      "protocols": [
+        "modbus_rtu"
+      ],
+      "verified": false
+    },
+    {
+      "model": "Z-8NTC",
+      "description": "Module with 8 NTC inputs / RS485 ModBUS RTU",
+      "catalog_page": "25",
+      "archetype": "rtu_cpu",
+      "protocols": [
+        "modbus_rtu"
+      ],
+      "verified": false
+    },
+    {
+      "model": "Z-D-IN",
+      "description": "Module with 5 digital inputs / RS485 - ModBUS RTU",
+      "catalog_page": "22",
+      "archetype": "rtu_cpu",
+      "protocols": [
+        "modbus_rtu"
+      ],
+      "verified": false
+    },
+    {
+      "model": "Z-D-IO",
+      "description": "6 DI, 2 DO control module / RS485 ModBUS RTU",
+      "catalog_page": "22",
+      "archetype": "rtu_cpu",
+      "protocols": [
+        "modbus_rtu"
+      ],
+      "verified": false
+    },
+    {
+      "model": "Z-D-OUT",
+      "description": "Relay output module with 5 outputs / RS485 - ModBUS RTU",
+      "catalog_page": "22",
+      "archetype": "rtu_cpu",
+      "protocols": [
+        "modbus_rtu"
+      ],
+      "verified": false
+    },
+    {
+      "model": "Z-DAQ-PID",
+      "description": "Universal I/O module PID / RS485 - ModBUS RTU",
+      "catalog_page": "23",
+      "archetype": "rtu_cpu",
+      "protocols": [
+        "modbus_rtu"
+      ],
+      "verified": false
+    },
+    {
+      "model": "Z-TWS11",
+      "description": "Multifunction controller IEC 61131, embedded PLC Straton with integrated I/O",
+      "catalog_page": "42",
+      "archetype": "rtu_cpu",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "ZE-2AI",
+      "description": "Analog input module, ModBUS RTU / ModBUS TCP-IP",
+      "catalog_page": "28",
+      "archetype": "rtu_cpu",
+      "protocols": [
+        "modbus_tcp",
+        "modbus_rtu"
+      ],
+      "verified": false
+    },
+    {
+      "model": "ZE-4DI-2AI-2DO",
+      "description": "Mixed module 2 AI 2 DO, 4 DI, ModBUS RTU / TCP-IP",
+      "catalog_page": "28",
+      "archetype": "rtu_cpu",
+      "protocols": [
+        "modbus_rtu"
+      ],
+      "verified": false
+    },
+    {
+      "model": "MY-PT-150-3",
+      "description": "Portable transmitter for PT100 with PT-150-3-M12",
+      "catalog_page": "251",
+      "archetype": "temperature",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "MY-PT-150-3R",
+      "description": "Portable transmitter for PT100 with PT-150-3R-M12",
+      "catalog_page": "251",
+      "archetype": "temperature",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "MY-PT-250-2",
+      "description": "Portable transmitter for PT100 with PT-250-2-M12",
+      "catalog_page": "251",
+      "archetype": "temperature",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "MY-PT-KIT",
+      "description": "Portable transmitter for PT100 with 3 PT probes",
+      "catalog_page": "251",
+      "archetype": "temperature",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "MY-TC-250-1.5",
+      "description": "Portable transmitter for thermocouple with 2 TCK probes",
+      "catalog_page": "252",
+      "archetype": "temperature",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "MY-TC-250-3",
+      "description": "Portable transmitter for thermocouple with TCK probe",
+      "catalog_page": "252",
+      "archetype": "temperature",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "MY-TC-AC",
+      "description": "Portable transmitter for thermocouple with 2 TCK probes",
+      "catalog_page": "252",
+      "archetype": "temperature",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "MY-TC-KIT",
+      "description": "Portable transmitter for thermocouple with 4 TCK probes",
+      "catalog_page": "252",
+      "archetype": "temperature",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "POZZ-100",
+      "description": "Stainless steel thermowell attachment 1/2\" GM for PT100 L=100mm",
+      "catalog_page": "231",
+      "archetype": "temperature",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "POZZ-150",
+      "description": "Stainless steel thermowell attachment 1/2\" GM for PT100 L=150mm",
+      "catalog_page": "231",
+      "archetype": "temperature",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "POZZ-200",
+      "description": "Stainless steel thermowell attachment 1/2\" GM for PT100 L=200mm",
+      "catalog_page": "231",
+      "archetype": "temperature",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "POZZ-250",
+      "description": "Stainless steel thermowell attachment 1/2\" GM for PT100 L=250mm",
+      "catalog_page": "231",
+      "archetype": "temperature",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "POZZ-300",
+      "description": "Stainless steel thermowell attachment 1/2\" GM for PT100 L=300mm",
+      "catalog_page": "231",
+      "archetype": "temperature",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "POZZ-50",
+      "description": "Stainless steel thermowell attachment 1/2\" GM for PT100 L=50mm",
+      "catalog_page": "231",
+      "archetype": "temperature",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "PT-150-3R-M12",
+      "description": "PT100 class B, d=3 mm, L=150 mm, reduced terminal attachment M12",
+      "catalog_page": "251",
+      "archetype": "temperature",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "PT100-100",
+      "description": "Pt100 L=100 mm 3-wire watertight head attachment 1/2\" G.M.",
+      "catalog_page": "231",
+      "archetype": "temperature",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "PT100-100-MA",
+      "description": "Pt100 L=100 mm 3-wire watertight head attachment 1/2\" G.M. 4-20 mA",
+      "catalog_page": "231",
+      "archetype": "temperature",
+      "protocols": [
+        "analog"
+      ],
+      "verified": false
+    },
+    {
+      "model": "PT100-150",
+      "description": "Pt100 L=150 mm 3-wire watertight head attachment 1/2\" G.M.",
+      "catalog_page": "231",
+      "archetype": "temperature",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "PT100-150-MA",
+      "description": "Pt100 L=150 mm 3-wire watertight head attachment 1/2\" G.M. 4-20 mA",
+      "catalog_page": "231",
+      "archetype": "temperature",
+      "protocols": [
+        "analog"
+      ],
+      "verified": false
+    },
+    {
+      "model": "PT100-200",
+      "description": "Pt100 L=200 mm 3-wire watertight head attachment 1/2\" G.M.",
+      "catalog_page": "231",
+      "archetype": "temperature",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "PT100-200-MA",
+      "description": "Pt100 L=200 mm 3-wire watertight head attachment 1/2\" G.M. 4-20 mA",
+      "catalog_page": "231",
+      "archetype": "temperature",
+      "protocols": [
+        "analog"
+      ],
+      "verified": false
+    },
+    {
+      "model": "PT100-250",
+      "description": "Pt100 L=250 mm 3-wire watertight head attachment 1/2\" G.M.",
+      "catalog_page": "231",
+      "archetype": "temperature",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "PT100-250-MA",
+      "description": "Pt100 L=250 mm 3-wire watertight head attachment 1/2\" G.M. 4-20 mA",
+      "catalog_page": "231",
+      "archetype": "temperature",
+      "protocols": [
+        "analog"
+      ],
+      "verified": false
+    },
+    {
+      "model": "PT100-300",
+      "description": "Pt100 L=300 mm 3-wire watertight head attachment 1/2\" G.M.",
+      "catalog_page": "231",
+      "archetype": "temperature",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "PT100-300-MA",
+      "description": "Pt100 L=300 mm 3-wire watertight head attachment 1/2\" G.M. 4-20 mA",
+      "catalog_page": "231",
+      "archetype": "temperature",
+      "protocols": [
+        "analog"
+      ],
+      "verified": false
+    },
+    {
+      "model": "PT100-50",
+      "description": "Pt100 L=50 mm 3-wire watertight head attachment 1/2\" G.M.",
+      "catalog_page": "231",
+      "archetype": "temperature",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "PT100-50-MA",
+      "description": "Pt100 L=50 mm 3-wire watertight head attachment 1/2\" G.M. 4-20 mA",
+      "catalog_page": "231",
+      "archetype": "temperature",
+      "protocols": [
+        "analog"
+      ],
+      "verified": false
+    },
+    {
+      "model": "R-4RTD-8DIDO",
+      "description": "4 RTD inputs / 8 digital input/output module, ModBUS (2 ETH)",
+      "catalog_page": "30",
+      "archetype": "temperature",
+      "protocols": [
+        "modbus_rtu"
+      ],
+      "verified": false
+    },
+    {
+      "model": "R-4RTD-8DIDO-P",
+      "description": "4 RTD inputs / 8 digital input/output module, Profinet IO (2 ETH)",
+      "catalog_page": "34",
+      "archetype": "temperature",
+      "protocols": [
+        "profinet"
+      ],
+      "verified": false
+    },
+    {
+      "model": "Z-8TC-1",
+      "description": "Module with 8 thermocouple inputs, ModBUS @14bit",
+      "catalog_page": "26",
+      "archetype": "temperature",
+      "protocols": [
+        "modbus_rtu"
+      ],
+      "verified": false
+    },
+    {
+      "model": "Z-8TC-LAB",
+      "description": "Module with 8 thermocouple inputs, ModBUS @15 bit, exchangeable terminals",
+      "catalog_page": "26",
+      "archetype": "temperature",
+      "protocols": [
+        "modbus_rtu"
+      ],
+      "verified": false
+    },
+    {
+      "model": "Z-8TC-SI",
+      "description": "Module with 8 thermocouple inputs, ModBUS @24bit",
+      "catalog_page": "26",
+      "archetype": "temperature",
+      "protocols": [
+        "modbus_rtu"
+      ],
+      "verified": false
+    },
+    {
+      "model": "Z-8TC-SI-LAB",
+      "description": "Module with 8 thermocouple inputs ModBUS @24 bit and interchangeable terminals",
+      "catalog_page": "26",
+      "archetype": "temperature",
+      "protocols": [
+        "modbus_rtu"
+      ],
+      "verified": false
+    },
+    {
+      "model": "ZC-4RTD",
+      "description": "4 input module for P100, Ni100, Pt500, Pt1000 / CANopen",
+      "catalog_page": "32",
+      "archetype": "temperature",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "ZC-8TC",
+      "description": "8 thermocouple input module (J,K,E,N,S,R,B,T) CANopen",
+      "catalog_page": "32",
+      "archetype": "temperature",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "EASY LP",
+      "description": "Plug & play configuration suite for loop-powered instruments",
+      "catalog_page": "210",
+      "archetype": "unclassified",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "EASY MYALARM2",
+      "description": "MYALARM2 configurator",
+      "catalog_page": "74",
+      "archetype": "unclassified",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "EASY SETUP",
+      "description": "SENECA programmable tool suite configurators",
+      "catalog_page": "210",
+      "archetype": "unclassified",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "EASY SETUP2",
+      "description": "SENECA programmable tool suite configurators",
+      "catalog_page": "210",
+      "archetype": "unclassified",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "LOG FACTORY",
+      "description": "Data visualization and archiving tool",
+      "catalog_page": "83",
+      "archetype": "unclassified",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "MSC",
+      "description": "Multifunction Bluetooth calibrator",
+      "catalog_page": "255",
+      "archetype": "unclassified",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "MSC-T",
+      "description": "MSC calibration report",
+      "catalog_page": "255",
+      "archetype": "unclassified",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "MY-UT",
+      "description": "Portable temperature/humidity transmitter with UT-M12 probe",
+      "catalog_page": "252",
+      "archetype": "unclassified",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "NTC-150",
+      "description": "External NTC probe, 1.5 m for MyALARM2",
+      "catalog_page": "80",
+      "archetype": "unclassified",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "PT100-A",
+      "description": "Air ambient resistance thermometer, IP66 standard",
+      "catalog_page": "231",
+      "archetype": "unclassified",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "PT100-A-MA",
+      "description": "Air ambient resistance thermometer, IP66, 4-20 mA output",
+      "catalog_page": "231",
+      "archetype": "unclassified",
+      "protocols": [
+        "analog"
+      ],
+      "verified": false
+    },
+    {
+      "model": "PT100-SOLAR-MA",
+      "description": "Temperature probe for photovoltaic modules, 4-20 mA output",
+      "catalog_page": "231",
+      "archetype": "unclassified",
+      "protocols": [
+        "analog"
+      ],
+      "verified": false
+    },
+    {
+      "model": "R-COMM-0-4GWW",
+      "description": "Communication module with 4GWW modem",
+      "catalog_page": "104",
+      "archetype": "unclassified",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "R-COMM-B-4GWW",
+      "description": "Communication module with mini UPS and 4GWW modem",
+      "catalog_page": "104",
+      "archetype": "unclassified",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "S400CL-1-P5",
+      "description": "5 pcs - End wall closure for S400CL-1 module",
+      "catalog_page": "235",
+      "archetype": "unclassified",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "S400HV-2",
+      "description": "230 Vac surge protection, type 2, 3 wires (L, N, PE), no contact FM",
+      "catalog_page": "235",
+      "archetype": "unclassified",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "S400HV-2-RIC-SL",
+      "description": "Replacement plug 1L-N/PE for S400HV-2, no FMII/T2 contact",
+      "catalog_page": "235",
+      "archetype": "unclassified",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "S400HV-2-RIC-SN",
+      "description": "Replacement plug N/PE for S400HV2 II/T2 335Vac/260Vac/-",
+      "catalog_page": "235",
+      "archetype": "unclassified",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "S400LV-1",
+      "description": "230 Vac 24V type 2, 3 wires (L, N, PE) with FM contact",
+      "catalog_page": "235",
+      "archetype": "unclassified",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "S400LV-1-RIC-SL",
+      "description": "Replacement plug 24Vac/dc for S400LV-1, FM III/T3 contact",
+      "catalog_page": "235",
+      "archetype": "unclassified",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "S400NET-1",
+      "description": "Surge protection C1/2/3 D1, BUS LINES 5F, RS232/422/485, LAN",
+      "catalog_page": "235",
+      "archetype": "unclassified",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "S400NET-1-RIC",
+      "description": "Replacement plug for S400NET-1 C1/C2/C3/D1",
+      "catalog_page": "235",
+      "archetype": "unclassified",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "SG-EQ4",
+      "description": "Load cell equalization board up to 4 cells",
+      "catalog_page": "210",
+      "archetype": "unclassified",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "STRATON-256-UPD",
+      "description": "Straton IDE 256 Tags upgrade from previous version",
+      "catalog_page": "43",
+      "archetype": "unclassified",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "STRATON-256-UPD2",
+      "description": "Straton IDE 256 Tags upgrade from 2 or more previous versions",
+      "catalog_page": "43",
+      "archetype": "unclassified",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "STRATON-512-UPD",
+      "description": "Straton IDE 512 Tags upgrade from previous version",
+      "catalog_page": "43",
+      "archetype": "unclassified",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "STRATON-512-UPD2",
+      "description": "Straton IDE 512 Tags upgrade from 2 or more previous versions",
+      "catalog_page": "43",
+      "archetype": "unclassified",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "STRATON-870-850",
+      "description": "License: IEC 60870-5-101/104 Master / Slave + IEC 61850 Client / Server",
+      "catalog_page": "43",
+      "archetype": "unclassified",
+      "protocols": [
+        "iec61850"
+      ],
+      "verified": false
+    },
+    {
+      "model": "STRATON-870M",
+      "description": "Activation License for IEC 60870-5-101/104 Master",
+      "catalog_page": "43",
+      "archetype": "unclassified",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "STRATON-870S",
+      "description": "Activation License for IEC 60870-5-101/104 Slave",
+      "catalog_page": "43",
+      "archetype": "unclassified",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "STRATON-870S-850",
+      "description": "License activation: IEC 60870-5-101/104 Slave + IEC 61850 Client / Server",
+      "catalog_page": "43",
+      "archetype": "unclassified",
+      "protocols": [
+        "iec61850"
+      ],
+      "verified": false
+    },
+    {
+      "model": "STRATON-D-USB",
+      "description": "Straton USB dongle",
+      "catalog_page": "43",
+      "archetype": "unclassified",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "STRATON-IDE256",
+      "description": "Straton 256 tag IDE with USB activation key",
+      "catalog_page": "43",
+      "archetype": "unclassified",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "STRATON-IDE512",
+      "description": "Straton 512 tag IDE with USB activation key",
+      "catalog_page": "43",
+      "archetype": "unclassified",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "STRATON-UN-UPD",
+      "description": "Straton IDE Unlimited Tags upgrade from previous version",
+      "catalog_page": "43",
+      "archetype": "unclassified",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "STRATON-UN-UPD2",
+      "description": "Straton IDE Unlimited Tags upgrade from 2 or more previous versions",
+      "catalog_page": "43",
+      "archetype": "unclassified",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "STRATON-UPGRADE1",
+      "description": "Straton upgrade from 256 to 512 tags",
+      "catalog_page": "43",
+      "archetype": "unclassified",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "STRATON-UPGRADE2",
+      "description": "Straton upgrade from 512 to unlimited tags",
+      "catalog_page": "43",
+      "archetype": "unclassified",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "STRATON-UPGRADE3",
+      "description": "Straton upgrade from 256 to unlimited tags",
+      "catalog_page": "43",
+      "archetype": "unclassified",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "TEST-4",
+      "description": "Signal generator, V-mA meter with ramp simulation",
+      "catalog_page": "254",
+      "archetype": "unclassified",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "TEST-4-C",
+      "description": "Carrying case for TEST-4 transport and protection",
+      "catalog_page": "254",
+      "archetype": "unclassified",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "TEST-4-R",
+      "description": "Set of precision test leads for Test-4",
+      "catalog_page": "254",
+      "archetype": "unclassified",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "TEST-4-T",
+      "description": "ISO 9001 calibration certificate for Test-4",
+      "catalog_page": "254",
+      "archetype": "unclassified",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "TREND VIEWER",
+      "description": "Data visualization tool",
+      "catalog_page": "67",
+      "archetype": "unclassified",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "USB-DR-OPC-KEY",
+      "description": "USB key for activating DR and OPC licenses (replacement)",
+      "catalog_page": "61",
+      "archetype": "unclassified",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "UT-M12",
+      "description": "Relative humidity/temperature sensor, M12 attachment",
+      "catalog_page": "252",
+      "archetype": "unclassified",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "VISUALEA",
+      "description": "Remote assistance card for VISUAL HMI Series",
+      "catalog_page": "51",
+      "archetype": "unclassified",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "VISUALTV",
+      "description": "HMI with external touchscreen, 2xETH, 4GB Flash, UL",
+      "catalog_page": "51",
+      "archetype": "unclassified",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "VISUALWIFI",
+      "description": "Wi-Fi expansion module VISUAL Series",
+      "catalog_page": "51",
+      "archetype": "unclassified",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "WEB FACTORY",
+      "description": "HMI / Web Editor integrated in Z-NET4",
+      "catalog_page": "67",
+      "archetype": "unclassified",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "Z-FLOWCOMPUTER",
+      "description": "Flow computer for liquids, gas, and steam, HMI 4.3\"",
+      "catalog_page": "48",
+      "archetype": "unclassified",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "Z-FLOWCOMPUTER-B",
+      "description": "Flow computer for liquids, gas, and steam",
+      "catalog_page": "48",
+      "archetype": "unclassified",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "Z190",
+      "description": "Adder-subtractor, 24 Vac/dc",
+      "catalog_page": "205",
+      "archetype": "unclassified",
+      "protocols": [],
+      "verified": false
+    },
+    {
+      "model": "Z202-LP",
+      "description": "A/D 0..500 Vac/V-I loop powered (5-28 Vdc)",
+      "catalog_page": "207",
+      "archetype": "unclassified",
+      "protocols": [],
+      "verified": false
+    }
+  ]
+}
