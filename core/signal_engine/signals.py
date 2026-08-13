@@ -28,7 +28,13 @@ SIGNAL_TYPES: dict[str, SignalType] = {
     "0-10V": SignalType("0-10V", 0.0, 10.0, "V"),
     "0-5V": SignalType("0-5V", 0.0, 5.0, "V"),
     "+-10V": SignalType("+-10V", -10.0, 10.0, "V"),
-    "PT100": SignalType("PT100", 18.52, 138.51, "ohm", kind="temperature"),   # -200..100C span example, see temp module
+    # Temperature RTDs use a DOCUMENTED LINEAR APPROXIMATION of resistance vs
+    # temperature over the span below (not full Callendar-Van Dusen): the low
+    # value is R at the low engineering temperature, high value is R at the high
+    # temperature. Spans here cover -200..+100 C (PT100 ~18.52..138.51 ohm,
+    # PT1000 x10). Replace with Callendar-Van Dusen when per-device accuracy is
+    # needed; flagged as an approximation until then.
+    "PT100": SignalType("PT100", 18.52, 138.51, "ohm", kind="temperature"),
     "PT1000": SignalType("PT1000", 185.2, 1385.1, "ohm", kind="temperature"),
     "DI": SignalType("DI", 0.0, 1.0, "", kind="digital"),
     "DO": SignalType("DO", 0.0, 1.0, "", kind="digital"),
