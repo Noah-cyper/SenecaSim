@@ -1,0 +1,23 @@
+{
+  "schema_version": "1.0",
+  "manufacturer": "SENECA",
+  "model": "R-16DI-8DO",
+  "category": "digital_io",
+  "verified": false,
+  "catalog_page": "29",
+  "power": { "note": "unverified; headline spec from catalog only" },
+  "communication": ["Ethernet", "RS485"],
+  "protocols": ["modbus_tcp", "modbus_rtu"],
+  "params": [
+    { "key": "slave_id", "type": "int", "min": 1, "max": 247, "default": 1 }
+  ],
+  "channels": [
+    { "id": "DI1", "type": "digital_input", "signal_types": ["DI"], "default_signal_type": "DI", "input_range": { "min": 0, "max": 1, "unit": "" }, "raw": { "min": 0, "max": 1, "map": "passthrough" }, "engineering_default": { "min": 0, "max": 1, "unit": "" }, "modbus": { "register": 40001, "table": "holding", "words": 1, "encoding": "uint16" } },
+    { "id": "DI2", "type": "digital_input", "signal_types": ["DI"], "default_signal_type": "DI", "input_range": { "min": 0, "max": 1, "unit": "" }, "raw": { "min": 0, "max": 1, "map": "passthrough" }, "engineering_default": { "min": 0, "max": 1, "unit": "" }, "modbus": { "register": 40002, "table": "holding", "words": 1, "encoding": "uint16" } },
+    { "id": "DI3", "type": "digital_input", "signal_types": ["DI"], "default_signal_type": "DI", "input_range": { "min": 0, "max": 1, "unit": "" }, "raw": { "min": 0, "max": 1, "map": "passthrough" }, "engineering_default": { "min": 0, "max": 1, "unit": "" }, "modbus": { "register": 40003, "table": "holding", "words": 1, "encoding": "uint16" } },
+    { "id": "DI4", "type": "digital_input", "signal_types": ["DI"], "default_signal_type": "DI", "input_range": { "min": 0, "max": 1, "unit": "" }, "raw": { "min": 0, "max": 1, "map": "passthrough" }, "engineering_default": { "min": 0, "max": 1, "unit": "" }, "modbus": { "register": 40004, "table": "holding", "words": 1, "encoding": "uint16" } },
+    { "id": "DO1", "type": "digital_output", "signal_types": ["DO"], "default_signal_type": "DO", "input_range": { "min": 0, "max": 1, "unit": "" }, "raw": { "min": 0, "max": 1, "map": "passthrough" }, "engineering_default": { "min": 0, "max": 1, "unit": "" }, "modbus": { "register": 40017, "table": "holding", "words": 1, "encoding": "uint16" } },
+    { "id": "DO2", "type": "digital_output", "signal_types": ["DO"], "default_signal_type": "DO", "input_range": { "min": 0, "max": 1, "unit": "" }, "raw": { "min": 0, "max": 1, "map": "passthrough" }, "engineering_default": { "min": 0, "max": 1, "unit": "" }, "modbus": { "register": 40018, "table": "holding", "words": 1, "encoding": "uint16" } }
+  ],
+  "fault_states": ["normal", "device_offline", "comm_loss", "power_failure"]
+}

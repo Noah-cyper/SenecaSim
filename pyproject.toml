@@ -7,7 +7,10 @@ requires-python = ">=3.11"
 [tool.pytest.ini_options]
 asyncio_mode = "auto"
 testpaths = ["tests"]
-filterwarnings = ["ignore::DeprecationWarning"]
+filterwarnings = [
+    "ignore::DeprecationWarning",
+    "ignore:Field name .register.:UserWarning",
+]
 
 [tool.setuptools]
 packages = ["core", "backend", "protocols"]
